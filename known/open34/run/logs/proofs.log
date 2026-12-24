@@ -1,0 +1,41 @@
+Searching 30 claims
+Lean checked Claims
+Nanoda checking exported declarations
+{
+  "proved": 15,
+  "unknown": 15,
+  "lean": "PASS",
+  "nanoda": "PASS",
+  "results": {
+    "r1c1": "PROVED",
+    "r2c1": "PROVED",
+    "r3c1": "PROVED",
+    "r4c1": "UNKNOWN",
+    "r5c1": "UNKNOWN",
+    "r6c1": "UNKNOWN",
+    "r7c1": "PROVED",
+    "r8c1": "PROVED",
+    "r9c1": "PROVED",
+    "r10c1": "PROVED",
+    "r1c2": "PROVED",
+    "r2c2": "PROVED",
+    "r3c2": "PROVED",
+    "r4c2": "UNKNOWN",
+    "r5c2": "PROVED",
+    "r6c2": "UNKNOWN",
+    "r7c2": "PROVED",
+    "r8c2": "UNKNOWN",
+    "r9c2": "UNKNOWN",
+    "r10c2": "UNKNOWN",
+    "r1c3": "UNKNOWN",
+    "r2c3": "UNKNOWN",
+    "r3c3": "PROVED",
+    "r4c3": "UNKNOWN",
+    "r5c3": "UNKNOWN",
+    "r6c3": "PROVED",
+    "r7c3": "UNKNOWN",
+    "r8c3": "UNKNOWN",
+    "r9c3": "UNKNOWN",
+    "r10c3": "PROVED"
+  }
+}
