@@ -63,3 +63,34 @@ jobs:
       - name: Rebuild and replay every saved proof
         working-directory: adynatos
         run: lake env python3 -BS ../.github/scripts/replay.py . --rebuild
+
+  tests:
+    name: Research tests ${{ matrix.shard }}/4
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          repository: Porismo/Adynatos
+          ref: ${{ env.ADYNATOS }}
+          path: adynatos
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+      - name: Install the pinned toolchain
+        working-directory: adynatos
+        run: .github/scripts/install_lean.sh
+      - name: Fetch mathlib and its build cache
+        working-directory: adynatos
+        run: lake exe cache get
+      - name: Lay this repository's research over the pinned checkout
+        # Each file keeps the path it had in Adynatos, so the tests read this repository's copy.
+        run: git ls-files -z -- . ':!:README.md' ':!:LICENSE' ':!:CITATION.cff' ':!:.gitignore' ':!:.github' ':!:heldout' | xargs -0 cp --parents -t adynatos
+      - name: Run the shard and fail on any skip
+        working-directory: adynatos
+        run: lake env python3 -BS ../.github/scripts/research_tests.py . --shard ${{ strategy.job-index }} --shards ${{ strategy.job-total }}
