@@ -1,0 +1,5 @@
+Transcription: sizes {32: 4, 33: 5, 34: 21}, no solution with |x| <= 5000
+Lean checked 30 control witnesses
+grind proved 0 of 30
+grind +suggestions proved 0 of 30
+aesop proved 0 of 30

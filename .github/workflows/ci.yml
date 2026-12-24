@@ -90,7 +90,7 @@ jobs:
         run: lake exe cache get
       - name: Lay this repository's research over the pinned checkout
         # Each file keeps the path it had in Adynatos, so the tests read this repository's copy.
-        run: git ls-files -z -- . ':!:README.md' ':!:LICENSE' ':!:CITATION.cff' ':!:.gitignore' ':!:.github' ':!:heldout' | xargs -0 cp --parents -t adynatos
+        run: git ls-files -z -- . ':!:README.md' ':!:LICENSE' ':!:CITATION.cff' ':!:.gitignore' ':!:.github' ':!:heldout' ':!:known' | xargs -0 cp --parents -t adynatos
       - name: Run the shard and fail on any skip
         working-directory: adynatos
         run: lake env python3 -BS ../.github/scripts/research_tests.py . --shard ${{ strategy.job-index }} --shards ${{ strategy.job-total }}

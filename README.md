@@ -2,7 +2,7 @@
 
 The research, the sum-of-three-cubes pilot and the saved proofs produced with [Adynatos](https://github.com/Porismo/Adynatos) up to commit [`64bae31`](https://github.com/Porismo/Adynatos/commit/64bae31489fcd4b2dfae9e50d8862ff13e0fbfbf), kept apart from the engine.
 
-Each saved proof is a folder with a `SHA256SUMS` manifest. [CI](.github/workflows/ci.yml) replays every one with [Nanoda](https://github.com/ammkrn/nanoda_lib) and rebuilds every proof batch from its Lean sources, using Adynatos at that commit. It also runs the 72 research tests there: the 48 in this repository's 11 test modules, and 24 from Adynatos's own test files that checked this research until it moved here.
+Each saved proof is a folder with a `SHA256SUMS` manifest. [CI](.github/workflows/ci.yml) replays every one with [Nanoda](https://github.com/ammkrn/nanoda_lib) and rebuilds every proof batch from its Lean sources, using Adynatos at that commit. The [known-set run](known/open34/README.md) came from a later commit, and the checker at `64bae31` replays and rebuilds it the same way. It also runs the 72 research tests there: the 48 in this repository's 11 test modules, and 24 from Adynatos's own test files that checked this research until it moved here.
 
 ## Contents
 
@@ -13,12 +13,13 @@ Each saved proof is a folder with a `SHA256SUMS` manifest. [CI](.github/workflow
 | `research/godel`, `offsets`, `quotient_bound` | Three studies of sums of three cubes: [the limits of two methods](research/godel/README.md), [integer obstructions beyond compatible residues](research/offsets/README.md) and [a bound on a reduced difference quotient](research/quotient_bound/README.md) |
 | [`pilots/three_cubes`](pilots/three_cubes/README.md) | The sum-of-three-cubes pilot |
 | [`heldout/open34`](heldout/open34/README.md) | A held-out test: the 30 curves of size at most 34 that were open until 2026. [Its one run](heldout/open34/README.md#results) proved none of them. |
+| [`known/open34`](known/open34/README.md) | The same 30 curves rerun as a known set, after Adynatos gained a search for quadratic identities. [It proved 15](known/open34/README.md#results). |
 | [`docs`](docs/additive-factorization.md) | Additive factorization, and [its proof](docs/additive-proof.md) |
 | `evidence`, `total_evidence`, `control_evidence`, `one_round`, `theorem_evidence`, `counterexamples` | The saved proofs behind the results in the [Adynatos reference](https://github.com/Porismo/Adynatos/blob/main/docs/reference.md) |
 | `inventory` | Proofs of the rules and two-rule compositions in the theorem catalogue |
 | `engine`, `lean`, the root scripts and tests | Code that only this research used |
 
-Every path outside `heldout` is the one the file had in Adynatos at `64bae31`.
+Every path outside `heldout` and `known` is the one the file had in Adynatos at `64bae31`.
 
 ## Check the proofs
 
