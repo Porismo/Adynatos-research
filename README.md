@@ -1,0 +1,59 @@
+# Adynatos research
+
+The research, the sum-of-three-cubes pilot and the saved proofs produced with [Adynatos](https://github.com/Porismo/Adynatos) up to commit [`64bae31`](https://github.com/Porismo/Adynatos/commit/64bae31489fcd4b2dfae9e50d8862ff13e0fbfbf), kept apart from the engine.
+
+Each saved proof is a folder with a `SHA256SUMS` manifest. [CI](.github/workflows/ci.yml) replays every one with [Nanoda](https://github.com/ammkrn/nanoda_lib) and rebuilds every proof batch from its Lean sources, using Adynatos at that commit.
+
+## Contents
+
+| Path | What it holds |
+|---|---|
+| [`research/known_cubics`](research/known_cubics/README.md) | 16 of 17 cubic targets, with controls. [`arguments.md`](research/known_cubics/arguments.md) challenges Proposition 8.11 of Lyczak, Mitankin and Uppal. |
+| [`research/refutation`](research/refutation/README.md), [`reductions`](research/reductions/README.md), [`coupled`](research/coupled/README.md) | Three of the search methods, each replayed on its source problems |
+| `research/godel`, `offsets`, `quotient_bound` | Three studies of sums of three cubes: [the limits of two methods](research/godel/README.md), [integer obstructions beyond compatible residues](research/offsets/README.md) and [a bound on a reduced difference quotient](research/quotient_bound/README.md) |
+| [`pilots/three_cubes`](pilots/three_cubes/README.md) | The sum-of-three-cubes pilot |
+| [`docs`](docs/additive-factorization.md) | Additive factorization, and [its proof](docs/additive-proof.md) |
+| `evidence`, `total_evidence`, `control_evidence`, `one_round`, `theorem_evidence`, `counterexamples` | The saved proofs behind the results in the [Adynatos reference](https://github.com/Porismo/Adynatos/blob/main/docs/reference.md) |
+| `inventory` | Proofs of the rules and two-rule compositions in the theorem catalogue |
+| `engine`, `lean`, the root scripts and tests | Code that only this research used |
+
+Every path is the one the file had in Adynatos at `64bae31`.
+
+## Check the proofs
+
+Check out the pinned commit of Adynatos inside this repository, as CI does, and install its toolchain:
+
+```sh
+git clone https://github.com/Porismo/Adynatos-research.git
+cd Adynatos-research
+git clone https://github.com/Porismo/Adynatos.git adynatos
+git -C adynatos checkout 64bae31489fcd4b2dfae9e50d8862ff13e0fbfbf
+(cd adynatos && .github/scripts/install_lean.sh && lake exe cache get)
+```
+
+Replay every saved export with Nanoda, or also rebuild each proof batch from its Lean sources:
+
+```sh
+cd adynatos
+lake env python3 -BS ../.github/scripts/replay.py .
+lake env python3 -BS ../.github/scripts/replay.py . --rebuild
+```
+
+## Rerun the research
+
+These files sat beside the engine at `64bae31`. To rerun a script or a test, run it in that checkout of Adynatos, where every path above still exists:
+
+```sh
+cd adynatos
+lake env python3 -BS -m unittest test_tower_bounds
+```
+
+Twelve engine tests that stayed in Adynatos also had methods that use this research. Those methods are still in the same checkout.
+
+## License
+
+[MIT](LICENSE), as for Adynatos.
+
+## Citation
+
+If you use these results, cite Adynatos. [CITATION.cff](CITATION.cff) names the commit they come from.

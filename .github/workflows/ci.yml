@@ -1,0 +1,65 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  PYTHON_VERSION: '3.15'
+  # The Adynatos commit these results ran on. Its checker and toolchain check them.
+  ADYNATOS: 64bae31489fcd4b2dfae9e50d8862ff13e0fbfbf
+
+jobs:
+  replay:
+    name: Replay every saved proof
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          repository: Porismo/Adynatos
+          ref: ${{ env.ADYNATOS }}
+          path: adynatos
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+      - name: Install the pinned toolchain
+        working-directory: adynatos
+        run: .github/scripts/install_lean.sh --checkers
+      - name: Replay every saved export with Nanoda
+        working-directory: adynatos
+        run: python3 -BS ../.github/scripts/replay.py .
+
+  rebuild:
+    name: Rebuild every proof batch from its sources
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          repository: Porismo/Adynatos
+          ref: ${{ env.ADYNATOS }}
+          path: adynatos
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+      - name: Install the pinned toolchain
+        working-directory: adynatos
+        run: .github/scripts/install_lean.sh
+      - name: Fetch mathlib and its build cache
+        working-directory: adynatos
+        run: lake exe cache get
+      - name: Rebuild and replay every saved proof
+        working-directory: adynatos
+        run: lake env python3 -BS ../.github/scripts/replay.py . --rebuild
