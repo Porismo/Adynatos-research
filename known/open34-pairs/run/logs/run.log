@@ -1,0 +1,30 @@
+adynatos a2b604097c2a7b9369cb5f5dba705486c6ccd9ab, clean=0 changes; research 2e43a66f7e719fc61d4a3bb7721497bc86144f10
+== checks: start 2026-12-24T20:40:49Z
+== checks: exit 0 after 50 s
+Transcription: sizes {32: 4, 33: 5, 34: 21}, no solution with |x| <= 5000
+Lean checked 30 control witnesses
+grind proved 0 of 30
+grind +suggestions proved 0 of 30
+aesop proved 0 of 30
+== proofs: start 2026-12-24T20:41:39Z
+== proofs: exit 0 after 923 s
+    "r8c3": "UNKNOWN",
+    "r9c3": "PROVED",
+    "r10c3": "PROVED"
+  }
+}
+== verify: start 2026-12-24T20:57:02Z
+== verify: exit 0 after 52 s
+  "valid": true,
+  "binding": "against_input",
+  "proved": 21,
+  "unknown": 9
+}
+== controls: start 2026-12-24T20:57:54Z
+== controls: exit 0 after 2029 s
+    "r8c3": "UNKNOWN",
+    "r9c3": "UNKNOWN",
+    "r10c3": "UNKNOWN"
+  }
+}
+== done 2026-12-24T21:31:43Z
