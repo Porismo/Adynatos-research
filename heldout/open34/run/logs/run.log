@@ -1,0 +1,29 @@
+adynatos 64bae31489fcd4b2dfae9e50d8862ff13e0fbfbf, clean=0 changes; research 0c6b67dd695dbc73190bf8648db7333d148139c7
+== checks: start 2026-12-24T12:57:16Z
+== checks: exit 0 after 119 s
+Transcription: sizes {32: 4, 33: 5, 34: 21}, no solution with |x| <= 5000
+Lean checked 30 control witnesses
+grind proved 0 of 30
+grind +suggestions proved 0 of 30
+aesop proved 0 of 30
+== proofs: start 2026-12-24T12:59:15Z
+== proofs: exit 0 after 601 s
+    "r8c3": "UNKNOWN",
+    "r9c3": "UNKNOWN",
+    "r10c3": "UNKNOWN"
+  }
+}
+== verify: start 2026-12-24T13:09:16Z
+== verify: exit 2 after 3 s
+usage: manifest.py [-h] {compile_manifest,manifest,verify} ...
+manifest.py: error: no matching proof roots
+== controls: start 2026-12-24T13:09:19Z
+== controls: exit 0 after 1191 s
+    "r8c3": "UNKNOWN",
+    "r9c3": "UNKNOWN",
+    "r10c3": "UNKNOWN"
+  }
+}
+== done 2026-12-24T13:29:10Z
+
+[exited with code 0]

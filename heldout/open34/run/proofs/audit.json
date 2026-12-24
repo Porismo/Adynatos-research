@@ -1,0 +1,131 @@
+{
+  "roots": [],
+  "lean": "NO_CLAIMS",
+  "nanoda": "NO_CLAIMS",
+  "round_limit": 3,
+  "facts": [],
+  "results": {
+    "r1c1": {
+      "statement": "∀ v0 v1 : ℤ, (((v1 ^ 3) - v1) = (((v0 ^ 4) + ((2 : ℤ) * v0)) - (2 : ℤ))) → False",
+      "status": "UNKNOWN"
+    },
+    "r2c1": {
+      "statement": "∀ v0 v1 : ℤ, (((v1 ^ 3) + v1) = (((v0 ^ 4) + v0) + (4 : ℤ))) → False",
+      "status": "UNKNOWN"
+    },
+    "r3c1": {
+      "statement": "∀ v0 v1 : ℤ, (((v1 ^ 3) + (v0 * v1)) = ((v0 ^ 4) + (4 : ℤ))) → False",
+      "status": "UNKNOWN"
+    },
+    "r4c1": {
+      "statement": "∀ v0 v1 : ℤ, (((v1 ^ 3) + (v0 * v1)) = (((v0 ^ 4) + v0) + (2 : ℤ))) → False",
+      "status": "UNKNOWN"
+    },
+    "r5c1": {
+      "statement": "∀ v0 v1 : ℤ, ((((v1 ^ 3) + (v1 ^ 2)) + (v0 * v1)) = ((v0 ^ 4) + (1 : ℤ))) → False",
+      "status": "UNKNOWN"
+    },
+    "r6c1": {
+      "statement": "∀ v0 v1 : ℤ, (((v1 ^ 3) + (v0 * v1)) = (((v0 ^ 4) + v0) + (3 : ℤ))) → False",
+      "status": "UNKNOWN"
+    },
+    "r7c1": {
+      "statement": "∀ v0 v1 : ℤ, (((v1 ^ 3) + (v0 * v1)) = (((v0 ^ 4) - v0) - (3 : ℤ))) → False",
+      "status": "UNKNOWN"
+    },
+    "r8c1": {
+      "statement": "∀ v0 v1 : ℤ, (((v1 ^ 3) + (v0 * v1)) = (((v0 ^ 4) + v0) - (3 : ℤ))) → False",
+      "status": "UNKNOWN"
+    },
+    "r9c1": {
+      "statement": "∀ v0 v1 : ℤ, ((((v1 ^ 3) + (v0 * v1)) + v1) = (((v0 ^ 4) - v0) + (1 : ℤ))) → False",
+      "status": "UNKNOWN"
+    },
+    "r10c1": {
+      "statement": "∀ v0 v1 : ℤ, (((v1 ^ 3) + (v1 ^ 2)) = (((v0 ^ 4) + v0) + (4 : ℤ))) → False",
+      "status": "UNKNOWN"
+    },
+    "r1c2": {
+      "statement": "∀ v0 v1 : ℤ, (((v1 ^ 3) - (v1 ^ 2)) = (((v0 ^ 4) + ((2 : ℤ) * v0)) + (2 : ℤ))) → False",
+      "status": "UNKNOWN"
+    },
+    "r2c2": {
+      "statement": "∀ v0 v1 : ℤ, (((v1 ^ 3) + (v1 ^ 2)) = (((v0 ^ 4) + ((2 : ℤ) * v0)) - (2 : ℤ))) → False",
+      "status": "UNKNOWN"
+    },
+    "r3c2": {
+      "statement": "∀ v0 v1 : ℤ, ((((v1 ^ 3) - (v1 ^ 2)) + (v0 * v1)) = ((v0 ^ 4) + (2 : ℤ))) → False",
+      "status": "UNKNOWN"
+    },
+    "r4c2": {
+      "statement": "∀ v0 v1 : ℤ, (((v1 ^ 3) + v1) = (((v0 ^ 4) + v0) + (6 : ℤ))) → False",
+      "status": "UNKNOWN"
+    },
+    "r5c2": {
+      "statement": "∀ v0 v1 : ℤ, (((v1 ^ 3) + v1) = (((v0 ^ 4) + v0) - (6 : ℤ))) → False",
+      "status": "UNKNOWN"
+    },
+    "r6c2": {
+      "statement": "∀ v0 v1 : ℤ, (((v1 ^ 3) + ((2 : ℤ) * v1)) = (((v0 ^ 4) + v0) + (4 : ℤ))) → False",
+      "status": "UNKNOWN"
+    },
+    "r7c2": {
+      "statement": "∀ v0 v1 : ℤ, (((v1 ^ 3) + v1) = (((v0 ^ 4) + ((2 : ℤ) * v0)) + (4 : ℤ))) → False",
+      "status": "UNKNOWN"
+    },
+    "r8c2": {
+      "statement": "∀ v0 v1 : ℤ, (((v1 ^ 3) + v1) = (((v0 ^ 4) + ((2 : ℤ) * v0)) - (4 : ℤ))) → False",
+      "status": "UNKNOWN"
+    },
+    "r9c2": {
+      "statement": "∀ v0 v1 : ℤ, ((((v1 ^ 3) + (v0 * v1)) + v1) = ((v0 ^ 4) + (4 : ℤ))) → False",
+      "status": "UNKNOWN"
+    },
+    "r10c2": {
+      "statement": "∀ v0 v1 : ℤ, ((((v1 ^ 3) + (v0 * v1)) - v1) = ((v0 ^ 4) + (4 : ℤ))) → False",
+      "status": "UNKNOWN"
+    },
+    "r1c3": {
+      "statement": "∀ v0 v1 : ℤ, ((((v1 ^ 3) + (v0 * v1)) - v1) = ((v0 ^ 4) - (4 : ℤ))) → False",
+      "status": "UNKNOWN"
+    },
+    "r2c3": {
+      "statement": "∀ v0 v1 : ℤ, (((v1 ^ 3) + (v0 * v1)) = (((v0 ^ 4) + v0) + (4 : ℤ))) → False",
+      "status": "UNKNOWN"
+    },
+    "r3c3": {
+      "statement": "∀ v0 v1 : ℤ, (((v1 ^ 3) + (v0 * v1)) = (((v0 ^ 4) - v0) - (4 : ℤ))) → False",
+      "status": "UNKNOWN"
+    },
+    "r4c3": {
+      "statement": "∀ v0 v1 : ℤ, (((v1 ^ 3) + (v0 * v1)) = (((v0 ^ 4) + (v0 ^ 2)) + (2 : ℤ))) → False",
+      "status": "UNKNOWN"
+    },
+    "r5c3": {
+      "statement": "∀ v0 v1 : ℤ, ((((v1 ^ 3) - (v1 ^ 2)) + v1) = (((v0 ^ 4) + v0) + (2 : ℤ))) → False",
+      "status": "UNKNOWN"
+    },
+    "r6c3": {
+      "statement": "∀ v0 v1 : ℤ, ((((v1 ^ 3) + (v1 ^ 2)) + v1) = (((v0 ^ 4) + v0) + (2 : ℤ))) → False",
+      "status": "UNKNOWN"
+    },
+    "r7c3": {
+      "statement": "∀ v0 v1 : ℤ, ((((v1 ^ 3) + (v1 ^ 2)) - v1) = (((v0 ^ 4) + v0) + (2 : ℤ))) → False",
+      "status": "UNKNOWN"
+    },
+    "r8c3": {
+      "statement": "∀ v0 v1 : ℤ, ((((v1 ^ 3) + (v0 * v1)) - v1) = (((v0 ^ 4) + v0) + (2 : ℤ))) → False",
+      "status": "UNKNOWN"
+    },
+    "r9c3": {
+      "statement": "∀ v0 v1 : ℤ, (((v1 ^ 3) - v1) = ((((v0 ^ 4) - (v0 ^ 2)) + v0) + (2 : ℤ))) → False",
+      "status": "UNKNOWN"
+    },
+    "r10c3": {
+      "statement": "∀ v0 v1 : ℤ, (((v1 ^ 3) - v1) = ((((v0 ^ 4) - (v0 ^ 2)) + v0) - (2 : ℤ))) → False",
+      "status": "UNKNOWN"
+    }
+  },
+  "proved": 0,
+  "unknown": 30
+}
