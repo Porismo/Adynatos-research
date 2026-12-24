@@ -2,7 +2,7 @@
 
 The research, the sum-of-three-cubes pilot and the saved proofs produced with [Adynatos](https://github.com/Porismo/Adynatos) up to commit [`64bae31`](https://github.com/Porismo/Adynatos/commit/64bae31489fcd4b2dfae9e50d8862ff13e0fbfbf), kept apart from the engine.
 
-Each saved proof is a folder with a `SHA256SUMS` manifest. [CI](.github/workflows/ci.yml) replays every one with [Nanoda](https://github.com/ammkrn/nanoda_lib) and rebuilds every proof batch from its Lean sources, using Adynatos at that commit. It also runs the 35 research tests there: the 11 test modules in this repository, and 24 methods of Adynatos's own tests that checked this research until it moved here.
+Each saved proof is a folder with a `SHA256SUMS` manifest. [CI](.github/workflows/ci.yml) replays every one with [Nanoda](https://github.com/ammkrn/nanoda_lib) and rebuilds every proof batch from its Lean sources, using Adynatos at that commit. It also runs the 72 research tests there: the 48 in this repository's 11 test modules, and 24 from Adynatos's own test files that checked this research until it moved here.
 
 ## Contents
 
