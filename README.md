@@ -12,6 +12,7 @@ Each saved proof is a folder with a `SHA256SUMS` manifest. [CI](.github/workflow
 | [`research/refutation`](research/refutation/README.md), [`reductions`](research/reductions/README.md), [`coupled`](research/coupled/README.md) | Three of the search methods, each replayed on its source problems |
 | `research/godel`, `offsets`, `quotient_bound` | Three studies of sums of three cubes: [the limits of two methods](research/godel/README.md), [integer obstructions beyond compatible residues](research/offsets/README.md) and [a bound on a reduced difference quotient](research/quotient_bound/README.md) |
 | [`pilots/three_cubes`](pilots/three_cubes/README.md) | The sum-of-three-cubes pilot |
+| [`heldout/open34`](heldout/open34/README.md) | A held-out test: the 30 curves of size at most 34 that were open until 2026 |
 | [`docs`](docs/additive-factorization.md) | Additive factorization, and [its proof](docs/additive-proof.md) |
 | `evidence`, `total_evidence`, `control_evidence`, `one_round`, `theorem_evidence`, `counterexamples` | The saved proofs behind the results in the [Adynatos reference](https://github.com/Porismo/Adynatos/blob/main/docs/reference.md) |
 | `inventory` | Proofs of the rules and two-rule compositions in the theorem catalogue |
@@ -48,7 +49,7 @@ cd adynatos
 lake env python3 -BS -m unittest test_tower_bounds
 ```
 
-Twelve engine tests that stayed in Adynatos also had methods that use this research. Those methods are still in the same checkout.
+Twelve test files that stayed in Adynatos lost 24 methods that used this research. That checkout still has them.
 
 ## License
 
