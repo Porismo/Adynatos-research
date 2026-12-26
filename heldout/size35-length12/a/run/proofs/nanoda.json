@@ -1,0 +1,29 @@
+{
+  "use_stdin": true,
+  "num_threads": 2,
+  "stack_size_bytes": 67108864,
+  "nat_extension": true,
+  "string_extension": true,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "print_success_message": true,
+  "pp_declars": [
+    "AdynatosClaim_E10645050_1",
+    "AdynatosClaim_E5650065_2",
+    "AdynatosClaim_E567736_15",
+    "AdynatosClaim_E6141375_2",
+    "AdynatosClaim_E8516040_1",
+    "AdynatosClaim_E922571_8",
+    "AdynatosClaim_E11283753_4",
+    "AdynatosClaim_E172941738_53",
+    "AdynatosClaim_E188062550_1",
+    "AdynatosClaim_E3761251_8",
+    "AdynatosClaim_E39796110_1",
+    "AdynatosClaim_E884358_23"
+  ],
+  "pp_to_stdout": true
+}

@@ -1,0 +1,84 @@
+{
+  "open_length12": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaa": 4,
+        "a": 1,
+        "bbbbb": -1,
+        "b": -1,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        1,
+        0
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaa": 4,
+        "a": 1,
+        "bbbbb": -1,
+        "b": -1,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        1,
+        0
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaa": 4,
+        "a": 1,
+        "bbbbb": -1,
+        "b": -1,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        1,
+        0
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaa": 4,
+        "a": 1,
+        "bbbbb": -1,
+        "b": -1,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        1,
+        0
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ]
+}

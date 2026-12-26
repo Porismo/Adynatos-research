@@ -1,0 +1,231 @@
+{
+ "adynatos": "330a4993ad46b5731c3099b631b960be7c8e6461",
+ "proved": {
+  "paper": 21,
+  "repository": 16
+ },
+ "paper": {
+  "started": "2026-12-26T17:09:50Z",
+  "finished": "2026-12-26T17:24:39Z",
+  "lean": "PASS",
+  "nanoda": "PASS"
+ },
+ "repository": {
+  "started": "2026-12-26T16:05:30Z",
+  "finished": "2026-12-26T16:26:21Z",
+  "lean": "PASS",
+  "nanoda": "PASS"
+ },
+ "curves": {
+  "r1c1": {
+   "paper": "y^3-y=x^4+2*x-2",
+   "paper_status": "PROVED",
+   "name": "E49131_20",
+   "repository": "x^4+2*x+y^3-y-2=0",
+   "repository_status": "PROVED"
+  },
+  "r2c1": {
+   "paper": "y^3+y=x^4+x+4",
+   "paper_status": "PROVED",
+   "name": "E1310160_1",
+   "repository": "x^4+x+y^3+y+4=0",
+   "repository_status": "PROVED"
+  },
+  "r3c1": {
+   "paper": "y^3+x*y=x^4+4",
+   "paper_status": "PROVED",
+   "name": "E1135472_1",
+   "repository": "x^4+x*y+y^3+4=0",
+   "repository_status": "PROVED"
+  },
+  "r4c1": {
+   "paper": "y^3+x*y=x^4+x+2",
+   "paper_status": "UNKNOWN",
+   "name": "E851604_1",
+   "repository": "x^4+x*y+x+y^3+2=0",
+   "repository_status": "UNKNOWN"
+  },
+  "r5c1": {
+   "paper": "y^3+y^2+x*y=x^4+1",
+   "paper_status": "PROVED",
+   "name": "E141934_23",
+   "repository": "x^4+x*y+y^3-y^2+1=0",
+   "repository_status": "UNKNOWN"
+  },
+  "r6c1": {
+   "paper": "y^3+x*y=x^4+x+3",
+   "paper_status": "PROVED",
+   "name": "E1703208_1",
+   "repository": "x^4+x*y+x+y^3+3=0",
+   "repository_status": "PROVED"
+  },
+  "r7c1": {
+   "paper": "y^3+x*y=x^4-x-3",
+   "paper_status": "PROVED",
+   "name": "E70967_24",
+   "repository": "x^4+x*y-x+y^3-3=0",
+   "repository_status": "PROVED"
+  },
+  "r8c1": {
+   "paper": "y^3+x*y=x^4+x-3",
+   "paper_status": "PROVED",
+   "name": "E212901_8",
+   "repository": "x^4+x*y+x+y^3-3=0",
+   "repository_status": "PROVED"
+  },
+  "r9c1": {
+   "paper": "y^3+x*y+y=x^4-x+1",
+   "paper_status": "PROVED",
+   "name": "E709670_3",
+   "repository": "x^4+x*y-x+y^3+y+1=0",
+   "repository_status": "PROVED"
+  },
+  "r10c1": {
+   "paper": "y^3+y^2=x^4+x+4",
+   "paper_status": "PROVED",
+   "name": "E262032_23",
+   "repository": "x^4+x+y^3-y^2+4=0",
+   "repository_status": "PROVED"
+  },
+  "r1c2": {
+   "paper": "y^3-y^2=x^4+2*x+2",
+   "paper_status": "PROVED",
+   "name": "E4520052_1",
+   "repository": "x^4+2*x+y^3+y^2+2=0",
+   "repository_status": "PROVED"
+  },
+  "r2c2": {
+   "paper": "y^3+y^2=x^4+2*x-2",
+   "paper_status": "PROVED",
+   "name": "E85284_53",
+   "repository": "-x^4+2*x+y^3+y^2+2=0",
+   "repository_status": "PROVED"
+  },
+  "r3c2": {
+   "paper": "y^3-y^2+x*y=x^4+2",
+   "paper_status": "PROVED",
+   "name": "E6528964_1",
+   "repository": "x^4+x*y+y^3+y^2+2=0",
+   "repository_status": "PROVED"
+  },
+  "r4c2": {
+   "paper": "y^3+y=x^4+x+6",
+   "paper_status": "PROVED",
+   "name": "E5240640_1",
+   "repository": "x^4+x+y^3+y+6=0",
+   "repository_status": "UNKNOWN"
+  },
+  "r5c2": {
+   "paper": "y^3+y=x^4+x-6",
+   "paper_status": "PROVED",
+   "name": "E98880_53",
+   "repository": "-x^4+x+y^3+y+6=0",
+   "repository_status": "PROVED"
+  },
+  "r6c2": {
+   "paper": "y^3+2*y=x^4+x+4",
+   "paper_status": "UNKNOWN",
+   "name": "E6550800_1",
+   "repository": "x^4+x+y^3+2*y+4=0",
+   "repository_status": "UNKNOWN"
+  },
+  "r7c2": {
+   "paper": "y^3+y=x^4+2*x+4",
+   "paper_status": "PROVED",
+   "name": "E3930480_1",
+   "repository": "x^4+2*x+y^3+y+4=0",
+   "repository_status": "PROVED"
+  },
+  "r8c2": {
+   "paper": "y^3+y=x^4+2*x-4",
+   "paper_status": "UNKNOWN",
+   "name": "E245655_16",
+   "repository": "x^4+2*x+y^3+y-4=0",
+   "repository_status": "UNKNOWN"
+  },
+  "r9c2": {
+   "paper": "y^3+x*y+y=x^4+4",
+   "paper_status": "UNKNOWN",
+   "name": "E5677360_1",
+   "repository": "x^4+x*y+y^3+y+4=0",
+   "repository_status": "UNKNOWN"
+  },
+  "r10c2": {
+   "paper": "y^3+x*y-y=x^4+4",
+   "paper_status": "UNKNOWN",
+   "name": "E1135472_5",
+   "repository": "x^4+x*y+y^3-y+4=0",
+   "repository_status": "UNKNOWN"
+  },
+  "r1c3": {
+   "paper": "y^3+x*y-y=x^4-4",
+   "paper_status": "UNKNOWN",
+   "name": "E70967_80",
+   "repository": "x^4+x*y+y^3-y-4=0",
+   "repository_status": "UNKNOWN"
+  },
+  "r2c3": {
+   "paper": "y^3+x*y=x^4+x+4",
+   "paper_status": "PROVED",
+   "name": "E3406416_1",
+   "repository": "x^4+x*y+x+y^3+4=0",
+   "repository_status": "UNKNOWN"
+  },
+  "r3c3": {
+   "paper": "y^3+x*y=x^4-x-4",
+   "paper_status": "PROVED",
+   "name": "E70967_48",
+   "repository": "x^4+x*y-x+y^3-4=0",
+   "repository_status": "PROVED"
+  },
+  "r4c3": {
+   "paper": "y^3+x*y=x^4+x^2+2",
+   "paper_status": "UNKNOWN",
+   "name": "E1987076_1",
+   "repository": "x^4+x^2+x*y+y^3+2=0",
+   "repository_status": "UNKNOWN"
+  },
+  "r5c3": {
+   "paper": "y^3-y^2+y=x^4+x+2",
+   "paper_status": "UNKNOWN",
+   "name": "E7533420_1",
+   "repository": "x^4+x+y^3+y^2+y+2=0",
+   "repository_status": "UNKNOWN"
+  },
+  "r6c3": {
+   "paper": "y^3+y^2+y=x^4+x+2",
+   "paper_status": "PROVED",
+   "name": "E327540_23",
+   "repository": "x^4+x+y^3-y^2+y+2=0",
+   "repository_status": "PROVED"
+  },
+  "r7c3": {
+   "paper": "y^3+y^2-y=x^4+x+2",
+   "paper_status": "PROVED",
+   "name": "E65508_115",
+   "repository": "x^4+x+y^3-y^2-y+2=0",
+   "repository_status": "UNKNOWN"
+  },
+  "r8c3": {
+   "paper": "y^3+x*y-y=x^4+x+2",
+   "paper_status": "UNKNOWN",
+   "name": "E851604_5",
+   "repository": "x^4+x*y+x+y^3-y+2=0",
+   "repository_status": "UNKNOWN"
+  },
+  "r9c3": {
+   "paper": "y^3-y=x^4-x^2+x+2",
+   "paper_status": "PROVED",
+   "name": "E65508_35",
+   "repository": "x^4-x^2+x+y^3-y+2=0",
+   "repository_status": "UNKNOWN"
+  },
+  "r10c3": {
+   "paper": "y^3-y=x^4-x^2+x-2",
+   "paper_status": "PROVED",
+   "name": "E16377_140",
+   "repository": "x^4-x^2+x+y^3-y-2=0",
+   "repository_status": "PROVED"
+  }
+ }
+}

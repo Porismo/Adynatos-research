@@ -1,0 +1,15 @@
+{
+  "roots": [],
+  "lean": "NO_CLAIMS",
+  "nanoda": "NO_CLAIMS",
+  "round_limit": 3,
+  "facts": [],
+  "results": {
+    "open_length12": {
+      "statement": "∀ v0 v1 : ℤ, ((((4 : ℤ) * (v1 ^ 3)) + v1) = (((v0 ^ 5) + v0) + (1 : ℤ))) → False",
+      "status": "UNKNOWN"
+    }
+  },
+  "proved": 0,
+  "unknown": 1
+}
