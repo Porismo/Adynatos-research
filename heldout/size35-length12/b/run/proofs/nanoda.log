@@ -1,0 +1,327 @@
+theorem AdynatosClaim_E1064505_8 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HSub.hSub
+        (HAdd.hAdd
+          (HAdd.hAdd (HAdd.hAdd (HAdd.hAdd (HPow.hPow v0 (OfNat.ofNat 4)) (HMul.hMul v0 v1)) v0)
+            (HPow.hPow v1 (OfNat.ofNat 3))) v1) (OfNat.ofNat 3)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E1703208_5 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HAdd.hAdd
+        (HSub.hSub
+          (HAdd.hAdd (HAdd.hAdd (HAdd.hAdd (HPow.hPow v0 (OfNat.ofNat 4)) (HMul.hMul v0 v1)) v0)
+            (HPow.hPow v1 (OfNat.ofNat 3))) v1) (OfNat.ofNat 3)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E17326866_1 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HAdd.hAdd
+        (HAdd.hAdd (HAdd.hAdd (HAdd.hAdd (HPow.hPow v0 (OfNat.ofNat 4)) v0) (HPow.hPow v1 (OfNat.ofNat 3)))
+          (HMul.hMul (OfNat.ofNat 2) (HPow.hPow v1 (OfNat.ofNat 2)))) (OfNat.ofNat 1)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E212901_32 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HSub.hSub
+        (HAdd.hAdd (HAdd.hAdd (HAdd.hAdd (HPow.hPow v0 (OfNat.ofNat 4)) (HMul.hMul v0 v1)) v0)
+          (HPow.hPow v1 (OfNat.ofNat 3))) (OfNat.ofNat 5)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E2270944_3 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HAdd.hAdd
+        (HAdd.hAdd (HSub.hSub (HAdd.hAdd (HPow.hPow v0 (OfNat.ofNat 4)) (HMul.hMul v0 v1)) v0)
+          (HPow.hPow v1 (OfNat.ofNat 3))) (OfNat.ofNat 5)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E567736_23 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HAdd.hAdd
+        (HSub.hSub
+          (HAdd.hAdd (HAdd.hAdd (HPow.hPow v0 (OfNat.ofNat 4)) (HMul.hMul v0 v1)) (HPow.hPow v1 (OfNat.ofNat 3)))
+          (HPow.hPow v1 (OfNat.ofNat 2))) (OfNat.ofNat 3)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E7860960_1 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HAdd.hAdd
+        (HAdd.hAdd
+          (HAdd.hAdd (HAdd.hAdd (HPow.hPow v0 (OfNat.ofNat 4)) (HMul.hMul (OfNat.ofNat 2) v0))
+            (HPow.hPow v1 (OfNat.ofNat 3))) v1) (OfNat.ofNat 5)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E993538_5 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HAdd.hAdd
+        (HSub.hSub
+          (HAdd.hAdd
+            (HAdd.hAdd (HAdd.hAdd (HPow.hPow v0 (OfNat.ofNat 4)) (HPow.hPow v0 (OfNat.ofNat 2))) (HMul.hMul v0 v1))
+            (HPow.hPow v1 (OfNat.ofNat 3))) v1) (OfNat.ofNat 1)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E10565354059_10 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HSub.hSub
+        (HSub.hSub
+          (HAdd.hAdd (HAdd.hAdd (HMul.hMul (OfNat.ofNat 4) (HPow.hPow v0 (OfNat.ofNat 4))) (HMul.hMul v0 v1))
+            (HPow.hPow v1 (OfNat.ofNat 3))) v1) (OfNat.ofNat 1)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E11070852_1 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HAdd.hAdd
+        (HAdd.hAdd
+          (HAdd.hAdd (HAdd.hAdd (HPow.hPow v0 (OfNat.ofNat 4)) (HMul.hMul (HMul.hMul (OfNat.ofNat 2) v0) v1)) v0)
+          (HPow.hPow v1 (OfNat.ofNat 3))) (OfNat.ofNat 2)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E112837530_1 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HAdd.hAdd
+        (HAdd.hAdd
+          (HAdd.hAdd
+            (HAdd.hAdd (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) (HPow.hPow v0 (OfNat.ofNat 4))) (HMul.hMul v0 v1)) v0)
+            (HPow.hPow v1 (OfNat.ofNat 3))) v1) (OfNat.ofNat 1)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E1331996_5 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HAdd.hAdd
+        (HSub.hSub
+          (HAdd.hAdd (HAdd.hAdd (HPow.hPow v0 (OfNat.ofNat 4)) (HMul.hMul v0 (HPow.hPow v1 (OfNat.ofNat 2))))
+            (HPow.hPow v1 (OfNat.ofNat 3))) v1) (OfNat.ofNat 2)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E14619202_3 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HAdd.hAdd
+        (HAdd.hAdd (HSub.hSub (HAdd.hAdd (HPow.hPow v0 (OfNat.ofNat 4)) (HMul.hMul v0 v1)) v0)
+          (HMul.hMul (OfNat.ofNat 2) (HPow.hPow v1 (OfNat.ofNat 3)))) (OfNat.ofNat 1)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E15045004_3 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HAdd.hAdd
+        (HAdd.hAdd
+          (HSub.hSub (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) (HPow.hPow v0 (OfNat.ofNat 4))) (HMul.hMul v0 v1)) v0)
+          (HPow.hPow v1 (OfNat.ofNat 3))) (OfNat.ofNat 2)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E1505777806_3 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HAdd.hAdd
+        (HAdd.hAdd (HSub.hSub (HAdd.hAdd (HPow.hPow v0 (OfNat.ofNat 4)) (HMul.hMul v0 v1)) v0)
+          (HMul.hMul (OfNat.ofNat 3) (HPow.hPow v1 (OfNat.ofNat 3)))) (OfNat.ofNat 1)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E1645404064616962_1 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HAdd.hAdd
+        (HAdd.hAdd (HAdd.hAdd (HPow.hPow v0 (OfNat.ofNat 4)) (HMul.hMul v0 v1))
+          (HMul.hMul (OfNat.ofNat 6) (HPow.hPow v1 (OfNat.ofNat 3)))) (OfNat.ofNat 1)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E17895590079_46 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HSub.hSub
+        (HSub.hSub
+          (HAdd.hAdd (HAdd.hAdd (HPow.hPow v0 (OfNat.ofNat 4)) v0)
+            (HMul.hMul (OfNat.ofNat 4) (HPow.hPow v1 (OfNat.ofNat 3)))) (HPow.hPow v1 (OfNat.ofNat 2))) (OfNat.ofNat 1))
+      (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E1993463030_1 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HAdd.hAdd
+        (HAdd.hAdd
+          (HAdd.hAdd (HAdd.hAdd (HMul.hMul (OfNat.ofNat 3) (HPow.hPow v0 (OfNat.ofNat 4))) (HMul.hMul v0 v1))
+            (HPow.hPow v1 (OfNat.ofNat 3))) v1) (OfNat.ofNat 1)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E2014164429406309599_10 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HSub.hSub
+        (HSub.hSub
+          (HAdd.hAdd (HAdd.hAdd (HPow.hPow v0 (OfNat.ofNat 4)) v0)
+            (HMul.hMul (OfNat.ofNat 8) (HPow.hPow v1 (OfNat.ofNat 3)))) v1) (OfNat.ofNat 1)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E20532669209_2 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HSub.hSub
+        (HAdd.hAdd (HAdd.hAdd (HMul.hMul (OfNat.ofNat 3) (HPow.hPow v0 (OfNat.ofNat 4))) (HMul.hMul v0 v1))
+          (HMul.hMul (OfNat.ofNat 2) (HPow.hPow v1 (OfNat.ofNat 3)))) (OfNat.ofNat 1)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E210853875_2 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HSub.hSub
+        (HAdd.hAdd
+          (HAdd.hAdd (HAdd.hAdd (HPow.hPow v0 (OfNat.ofNat 4)) v0)
+            (HMul.hMul (OfNat.ofNat 2) (HPow.hPow v1 (OfNat.ofNat 3)))) (HMul.hMul (OfNat.ofNat 3) v1)) (OfNat.ofNat 1))
+      (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E30090008_1 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HAdd.hAdd
+        (HAdd.hAdd (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) (HPow.hPow v0 (OfNat.ofNat 4))) (HMul.hMul v0 v1))
+          (HPow.hPow v1 (OfNat.ofNat 3))) (OfNat.ofNat 3)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E30706875_2 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HSub.hSub
+        (HAdd.hAdd
+          (HAdd.hAdd (HAdd.hAdd (HPow.hPow v0 (OfNat.ofNat 4)) (HMul.hMul (OfNat.ofNat 2) v0))
+            (HPow.hPow v1 (OfNat.ofNat 3))) (HMul.hMul (OfNat.ofNat 4) v1)) (OfNat.ofNat 1)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E35297894_5 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HAdd.hAdd
+        (HSub.hSub
+          (HAdd.hAdd
+            (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) (HPow.hPow v0 (OfNat.ofNat 4)))
+              (HMul.hMul v0 (HPow.hPow v1 (OfNat.ofNat 2)))) (HPow.hPow v1 (OfNat.ofNat 3))) v1) (OfNat.ofNat 1))
+      (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E4028328858812619198_5 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HAdd.hAdd
+        (HSub.hSub
+          (HAdd.hAdd (HAdd.hAdd (HPow.hPow v0 (OfNat.ofNat 4)) v0)
+            (HMul.hMul (OfNat.ofNat 8) (HPow.hPow v1 (OfNat.ofNat 3)))) v1) (OfNat.ofNat 1)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E421707750_1 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HAdd.hAdd
+        (HAdd.hAdd
+          (HAdd.hAdd (HAdd.hAdd (HPow.hPow v0 (OfNat.ofNat 4)) v0)
+            (HMul.hMul (OfNat.ofNat 2) (HPow.hPow v1 (OfNat.ofNat 3)))) (HMul.hMul (OfNat.ofNat 3) v1)) (OfNat.ofNat 1))
+      (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E73096010_3 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HAdd.hAdd
+        (HAdd.hAdd
+          (HAdd.hAdd (HSub.hSub (HAdd.hAdd (HPow.hPow v0 (OfNat.ofNat 4)) (HMul.hMul v0 v1)) v0)
+            (HMul.hMul (OfNat.ofNat 2) (HPow.hPow v1 (OfNat.ofNat 3)))) v1) (OfNat.ofNat 1)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E7309601_18 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HSub.hSub
+        (HAdd.hAdd
+          (HSub.hSub (HAdd.hAdd (HPow.hPow v0 (OfNat.ofNat 4)) (HMul.hMul v0 v1)) (HMul.hMul (OfNat.ofNat 2) v0))
+          (HMul.hMul (OfNat.ofNat 2) (HPow.hPow v1 (OfNat.ofNat 3)))) (OfNat.ofNat 1)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E752888903_6 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HSub.hSub
+        (HAdd.hAdd (HSub.hSub (HAdd.hAdd (HPow.hPow v0 (OfNat.ofNat 4)) (HMul.hMul v0 v1)) v0)
+          (HMul.hMul (OfNat.ofNat 3) (HPow.hPow v1 (OfNat.ofNat 3)))) (OfNat.ofNat 1)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E8687179650_1 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HAdd.hAdd
+        (HAdd.hAdd
+          (HAdd.hAdd (HAdd.hAdd (HPow.hPow v0 (OfNat.ofNat 4)) v0)
+            (HMul.hMul (OfNat.ofNat 3) (HPow.hPow v1 (OfNat.ofNat 3)))) (HMul.hMul (OfNat.ofNat 2) v1)) (OfNat.ofNat 1))
+      (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E88708750_1 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HAdd.hAdd
+        (HAdd.hAdd
+          (HAdd.hAdd (HAdd.hAdd (HPow.hPow v0 (OfNat.ofNat 4)) (HMul.hMul v0 v1)) (HPow.hPow v1 (OfNat.ofNat 3)))
+          (HMul.hMul (OfNat.ofNat 4) v1)) (OfNat.ofNat 1)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E980766_53 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HAdd.hAdd
+        (HAdd.hAdd
+          (HAdd.hAdd (HAdd.hAdd (Neg.neg (HPow.hPow v0 (OfNat.ofNat 4))) (HMul.hMul (OfNat.ofNat 2) v0))
+            (HPow.hPow v1 (OfNat.ofNat 3))) (HMul.hMul (OfNat.ofNat 2) (HPow.hPow v1 (OfNat.ofNat 2)))) (OfNat.ofNat 1))
+      (OfNat.ofNat 0)) :
+  False :=
+  _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 38929 declarations with no errors

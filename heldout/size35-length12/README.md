@@ -31,7 +31,7 @@ So the search can reach at most 96 of the 180 as it stands, and at most 31 of th
 | Batch | Size 35 | Length at most 12 | Total | State |
 |---|---:|---:|---:|---|
 | `a` | 14 | 47 | 61 | Opened by this protocol, and [run once](#results) |
-| `b` | 14 | 46 | 60 | Opened by [its own protocol](b/README.md), for the engine with the composer |
+| `b` | 14 | 46 | 60 | Opened by [its own protocol](b/README.md), for the engine with the composer, and [run once](b/README.md#results) |
 | `c` | 13 | 46 | 59 | Sealed |
 
 **Batch `c` is sealed**, and batch `b` was until [its protocol](b/README.md) opened it. No file here states the equations of a sealed batch, apart from one polynomial of batch `c` that [a scan found](#after-the-run) in the traces of earlier runs. Nobody runs Adynatos on them, or reads their proofs, until a protocol for that batch is committed here. `build.py --open c` then writes its cases. A sealed batch is kept for a later change to the engine, so that the change can be measured on curves that no earlier version was run on.
@@ -169,6 +169,8 @@ $H$, $d$ and the number of candidates are those of the identity $HT=U^2+dV^2$ th
 ## After the run
 
 **Batch `a` is spent.** It is a known set from here on, and later changes to the engine may be developed on it.
+
+**Batch `b` is spent too.** [Its one run](b/README.md#results), on the engine with the composer that was built on batch `a`, proved 32 of the 58 equations it scores.
 
 **Three sealed equations were searched by accident.** After the freeze, a scan of 198 made-up curves $ay^3+py=x^4+qx+k$, with $a\in\{2,3\}$, $p,q\in\{-1,0,1\}$ and $\lvert k\rvert\le5$, tried the substitution $Y=ay$ before the quadratic identity search. Three of those curves turned out to be equations of the sealed batches: `E13494648_5` of batch `b`, and `E26989296_5` and `E6747324_5` of batch `c`. The scan ran the search of Adynatos on their scaled forms, outside the engine, and one result was read: the search finds a pair of identities for the scaled form of `E6747324_5`. A run of the engine that included that equation was stopped within a minute, before it gave a result. A protocol that opens batch `b` or `c` must report these three apart from the rest.
 
