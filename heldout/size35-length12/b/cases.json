@@ -1,0 +1,782 @@
+{
+ "E10235625_2": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+x+y^3+4*y-1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E1064505_8": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+x*y+x+y^3+y-3=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E131016_115": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+x+y^3-y^2-y+3=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E1703208_5": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+x*y+x+y^3-y+3=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E17326866_1": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+x+y^3+2*y^2+1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E212901_32": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+x*y+x+y^3-5=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E2270944_3": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+x*y-x+y^3+5=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E3974152_1": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+x^2+x*y+y^3+3=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E5109624_1": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+x*y+2*x+y^3+3=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E567736_23": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+x*y+y^3-y^2+3=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E7860960_1": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+2*x+y^3+y+5=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E9040104_1": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+2*x+y^3+y^2+3=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E9083776_1": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+x*y+y^3+7=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E993538_5": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+x^2+x*y+y^3-y+1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E10565354059_10": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "4*x^4+x*y+y^3-y-1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E11070852_1": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+2*x*y+x+y^3+2=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E112837530_1": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "2*x^4+x*y+x+y^3+y+1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E1331996_5": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+x*y^2+y^3-y+2=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E13494648_5": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+x+2*y^3-y+3=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E1403272_1": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^5+x*y+y^3+3=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E14619202_3": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+x*y-x+2*y^3+1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E15045004_1": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "2*x^4+x*y+y^3+2=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E15045004_3": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "2*x^4+x*y-x+y^3+2=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E1505777806_3": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+x*y-x+3*y^3+1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E15800490_53": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "-x^4+2*x+2*y^4+y+1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E1645404064616962_1": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+x*y+6*y^3+1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E17895590079_46": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+x+4*y^3-y^2-1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E1937044265_2": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "2*x^4+x*y+2*y^3+y-1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E1993463030_1": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "3*x^4+x*y+y^3+y+1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E2014164429406309599_10": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+x+8*y^3-y-1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E20532669209_2": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "3*x^4+x*y+2*y^3-1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E210853875_2": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+x+2*y^3+3*y-1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E215888_13": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^5-x*y+y^3+4=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E22567506_5": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "2*x^4+x*y+x+y^3-y+1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E2280317_4": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^5+2*x*y+y^3-2=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E232642671027_2": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+x*y+x+4*y^3-1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E24381586290_1": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "4*x^4+x+y^3+y+1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E2631135_2": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^5+x*y+x+y^3+y-1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E2633415_212": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "-x^4+x+2*y^4+y-2=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E2806544_1": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^5+x*y+y^3+4=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E30090008_1": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "2*x^4+x*y+y^3+3=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E30706875_2": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+2*x+y^3+4*y-1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E3471924_5": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "2*x^4+x+y^3-y+2=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E35297894_5": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "2*x^4+x*y^2+y^3-y+1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E35791180158_23": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+x+4*y^3-y^2+1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E37612510_3": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "2*x^4+x*y-x+y^3+y+1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E4028328858812619198_5": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+x+8*y^3-y+1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E4110020521477_2": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "2*x^4+x*y+4*y^3-1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E421707750_1": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+x+2*y^3+3*y+1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E4876317258_23": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "4*x^4+x+y^3-y^2+1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E73096010_3": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+x*y-x+2*y^3+y+1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E7309601_18": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+x*y-2*x+2*y^3-1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E752888903_6": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+x*y-x+3*y^3-1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E77547557009_6": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+x*y-x+4*y^3-1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E79806223718_1": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "2*x^4+x*y+3*y^3+1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E8679810_23": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "2*x^4+x+y^3-y^2+y+1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E8687179650_1": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+x+3*y^3+2*y+1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E88708750_1": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+x*y+y^3+4*y+1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E89477950395_2": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "x^4+x+4*y^3+y-1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ },
+ "E980766_53": {
+  "version": 1,
+  "unknowns": {
+   "x": "integer",
+   "y": "integer"
+  },
+  "constraints": [
+   "-x^4+2*x+y^3+2*y^2+1=0"
+  ],
+  "goal": {
+   "impossible": true
+  }
+ }
+}
