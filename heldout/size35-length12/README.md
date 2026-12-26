@@ -31,10 +31,10 @@ So the search can reach at most 96 of the 180 as it stands, and at most 31 of th
 | Batch | Size 35 | Length at most 12 | Total | State |
 |---|---:|---:|---:|---|
 | `a` | 14 | 47 | 61 | Opened by this protocol, and [run once](#results) |
-| `b` | 14 | 46 | 60 | Sealed |
+| `b` | 14 | 46 | 60 | Opened by [its own protocol](b/README.md), for the engine with the composer |
 | `c` | 13 | 46 | 59 | Sealed |
 
-**Batches `b` and `c` are sealed.** No file here states their equations. Nobody runs Adynatos on them, or reads their proofs, until a protocol for that batch is committed here. `build.py --open b` then writes its cases. They are kept for later changes to the engine, so that each change can be measured on curves that no earlier version was run on.
+**Batch `c` is sealed**, and batch `b` was until [its protocol](b/README.md) opened it. No file here states the equations of a sealed batch, apart from one polynomial of batch `c` that [a scan found](#after-the-run) in the traces of earlier runs. Nobody runs Adynatos on them, or reads their proofs, until a protocol for that batch is committed here. `build.py --open c` then writes its cases. A sealed batch is kept for a later change to the engine, so that the change can be measured on curves that no earlier version was run on.
 
 ## Protocol for batch `a`
 
@@ -171,3 +171,5 @@ $H$, $d$ and the number of candidates are those of the identity $HT=U^2+dV^2$ th
 **Batch `a` is spent.** It is a known set from here on, and later changes to the engine may be developed on it.
 
 **Three sealed equations were searched by accident.** After the freeze, a scan of 198 made-up curves $ay^3+py=x^4+qx+k$, with $a\in\{2,3\}$, $p,q\in\{-1,0,1\}$ and $\lvert k\rvert\le5$, tried the substitution $Y=ay$ before the quadratic identity search. Three of those curves turned out to be equations of the sealed batches: `E13494648_5` of batch `b`, and `E26989296_5` and `E6747324_5` of batch `c`. The scan ran the search of Adynatos on their scaled forms, outside the engine, and one result was read: the search finds a pair of identities for the scaled form of `E6747324_5`. A run of the engine that included that equation was stopped within a minute, before it gave a result. A protocol that opens batch `b` or `c` must report these three apart from the rest.
+
+**A scan found two more places.** At the freeze of batch `b`, [`sealed.py`](sealed.py) compared the polynomials in the files of this repository and of Adynatos with the 180 equations. `E4110020521477_2` of batch `b` is a polynomial in a unit test of the composer, and the [protocol of batch `b`](b/README.md) reports it apart. `E2176462936154_1` of batch `c` is a polynomial in the dilation traces of the three runs on the known curves, under the curve `r3c1`: [`heldout/open34`](../open34/run/proofs/dilation.json), [`known/open34`](../../known/open34/run/proofs/dilation.json) and [`known/open34-pairs`](../../known/open34-pairs/run/proofs/dilation.json). A protocol that opens batch `c` must say so.
