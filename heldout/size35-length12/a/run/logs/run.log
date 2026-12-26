@@ -1,0 +1,12 @@
+adynatos 330a4993ad46b5731c3099b631b960be7c8e6461, clean=0 changes; research add771d0a809a3754e95b070051c2ddffadab0ca
+== checks: start 2026-12-26T16:20:39Z, load { 254.35 246.63 204.54 }
+== checks: exit 0 after 65 s
+== controls: start 2026-12-26T16:21:44Z, load { 262.89 251.39 209.70 }
+== proofs: start 2026-12-26T16:21:44Z, load { 262.89 251.39 209.70 }
+== open: start 2026-12-26T16:21:44Z, load { 262.89 251.39 209.70 }
+== open: exit 0 after 51 s
+== proofs: exit 0 after 1780 s
+== verify: start 2026-12-26T16:51:24Z, load { 300.73 288.89 277.61 }
+== verify: exit 0 after 61 s
+== controls: exit 0 after 2024 s
+== done 2026-12-26T16:55:28Z

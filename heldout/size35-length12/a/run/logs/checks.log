@@ -1,0 +1,6 @@
+Transcription: 14 of size 35, 47 of size 36 to 85 with L at most 4096, no solution with |x| <= 5000
+open_length12: length at most 12, no solution with |x| <= 5000
+Lean checked 61 control witnesses
+grind proved 0 of 61
+grind +suggestions proved 0 of 61
+aesop proved 0 of 61

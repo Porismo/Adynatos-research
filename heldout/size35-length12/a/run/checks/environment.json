@@ -1,0 +1,7 @@
+{
+  "adynatos": "330a4993ad46b5731c3099b631b960be7c8e6461",
+  "lean": "Lean (version 4.37.0, arm64-apple-darwin24.6.0, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)",
+  "python": "3.15.2",
+  "system": "Darwin arm64",
+  "cpus": 10
+}

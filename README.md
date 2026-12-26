@@ -13,7 +13,7 @@ Each saved proof is a folder with a `SHA256SUMS` manifest. [CI](.github/workflow
 | `research/godel`, `offsets`, `quotient_bound` | Three studies of sums of three cubes: [the limits of two methods](research/godel/README.md), [integer obstructions beyond compatible residues](research/offsets/README.md) and [a bound on a reduced difference quotient](research/quotient_bound/README.md) |
 | [`pilots/three_cubes`](pilots/three_cubes/README.md) | The sum-of-three-cubes pilot |
 | [`heldout/open34`](heldout/open34/README.md) | A held-out test: the 30 curves of size at most 34 that were open until 2026. [Its one run](heldout/open34/README.md#results) proved none of them. |
-| [`heldout/size35-length12`](heldout/size35-length12/README.md) | A second held-out test: 180 curves of size 35 or of length at most 12 that Adynatos has not seen, in three batches. Batch `a`, of 61, is frozen and not run yet. The other two are sealed. |
+| [`heldout/size35-length12`](heldout/size35-length12/README.md) | A second held-out test: 180 curves of size 35 or of length at most 12 that Adynatos has not seen, in three batches. [The one run of batch `a`](heldout/size35-length12/README.md#results) proved 12 of its 61. The other two are sealed. |
 | [`known/open34`](known/open34/README.md) | The same 30 curves rerun as a known set, after Adynatos gained a search for quadratic identities. [It proved 15](known/open34/README.md#results). |
 | [`known/open34-pairs`](known/open34-pairs/README.md) | The same 30 curves rerun after the search learned to prove the sign of $H$ through the curve and to pair identities. [It proved 21](known/open34-pairs/README.md#results). |
 | [`docs`](docs/additive-factorization.md) | Additive factorization, and [its proof](docs/additive-proof.md) |

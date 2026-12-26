@@ -1,0 +1,125 @@
+theorem AdynatosClaim_E10645050_1 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HAdd.hAdd
+        (HAdd.hAdd
+          (HAdd.hAdd (HAdd.hAdd (HAdd.hAdd (HPow.hPow v0 (OfNat.ofNat 4)) (HMul.hMul v0 v1)) v0)
+            (HPow.hPow v1 (OfNat.ofNat 3))) (HMul.hMul (OfNat.ofNat 2) v1)) (OfNat.ofNat 1)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E5650065_2 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HSub.hSub
+        (HAdd.hAdd
+          (HAdd.hAdd
+            (HAdd.hAdd (HAdd.hAdd (HPow.hPow v0 (OfNat.ofNat 4)) (HMul.hMul (OfNat.ofNat 2) v0))
+              (HPow.hPow v1 (OfNat.ofNat 3))) (HPow.hPow v1 (OfNat.ofNat 2))) v1) (OfNat.ofNat 1)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E567736_15 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HAdd.hAdd
+        (HSub.hSub
+          (HAdd.hAdd (HSub.hSub (HAdd.hAdd (HPow.hPow v0 (OfNat.ofNat 4)) (HMul.hMul v0 v1)) v0)
+            (HPow.hPow v1 (OfNat.ofNat 3))) v1) (OfNat.ofNat 3)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E6141375_2 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HSub.hSub
+        (HAdd.hAdd
+          (HAdd.hAdd (HAdd.hAdd (HPow.hPow v0 (OfNat.ofNat 4)) (HMul.hMul (OfNat.ofNat 2) v0))
+            (HPow.hPow v1 (OfNat.ofNat 3))) (HMul.hMul (OfNat.ofNat 3) v1)) (OfNat.ofNat 1)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E8516040_1 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HAdd.hAdd
+        (HAdd.hAdd
+          (HAdd.hAdd (HAdd.hAdd (HAdd.hAdd (HPow.hPow v0 (OfNat.ofNat 4)) (HMul.hMul v0 v1)) v0)
+            (HPow.hPow v1 (OfNat.ofNat 3))) v1) (OfNat.ofNat 3)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E922571_8 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HSub.hSub
+        (HAdd.hAdd (HAdd.hAdd (HPow.hPow v0 (OfNat.ofNat 4)) (HMul.hMul (HMul.hMul (OfNat.ofNat 2) v0) v1))
+          (HPow.hPow v1 (OfNat.ofNat 3))) (OfNat.ofNat 3)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E11283753_4 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HSub.hSub
+        (HAdd.hAdd
+          (HAdd.hAdd (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) (HPow.hPow v0 (OfNat.ofNat 4))) (HMul.hMul v0 v1)) v0)
+          (HPow.hPow v1 (OfNat.ofNat 3))) (OfNat.ofNat 2)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E172941738_53 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HAdd.hAdd
+        (HAdd.hAdd (HAdd.hAdd (HAdd.hAdd (Neg.neg (HPow.hPow v0 (OfNat.ofNat 4))) v0) (HPow.hPow v1 (OfNat.ofNat 3)))
+          (HMul.hMul (OfNat.ofNat 4) (HPow.hPow v1 (OfNat.ofNat 2)))) (OfNat.ofNat 1)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E188062550_1 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HAdd.hAdd
+        (HAdd.hAdd
+          (HAdd.hAdd (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) (HPow.hPow v0 (OfNat.ofNat 4))) (HMul.hMul v0 v1))
+            (HPow.hPow v1 (OfNat.ofNat 3))) (HMul.hMul (OfNat.ofNat 2) v1)) (OfNat.ofNat 1)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E3761251_8 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HSub.hSub
+        (HAdd.hAdd (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) (HPow.hPow v0 (OfNat.ofNat 4))) (HMul.hMul v0 v1))
+          (HPow.hPow v1 (OfNat.ofNat 3))) (OfNat.ofNat 3)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E39796110_1 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HAdd.hAdd
+        (HAdd.hAdd
+          (HAdd.hAdd (HAdd.hAdd (HPow.hPow v0 (OfNat.ofNat 4)) (HMul.hMul (OfNat.ofNat 6) v0))
+            (HPow.hPow v1 (OfNat.ofNat 3))) v1) (OfNat.ofNat 1)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+theorem AdynatosClaim_E884358_23 (v0 v1 : Int)
+  (a._@._internal._hyg.0 :
+    Eq
+      (HAdd.hAdd
+        (HSub.hSub
+          (HAdd.hAdd (HAdd.hAdd (HPow.hPow v0 (OfNat.ofNat 4)) (HMul.hMul (OfNat.ofNat 4) v0))
+            (HPow.hPow v1 (OfNat.ofNat 3))) (HPow.hPow v1 (OfNat.ofNat 2))) (OfNat.ofNat 1)) (OfNat.ofNat 0)) :
+  False :=
+  _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 38522 declarations with no errors
