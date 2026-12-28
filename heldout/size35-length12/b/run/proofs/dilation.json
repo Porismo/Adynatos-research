@@ -1,0 +1,6667 @@
+{
+  "E10235625_2": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 1,
+        "b": 4,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 1,
+        "b": 4,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 1,
+        "b": 4,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 1,
+        "b": 4,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E1064505_8": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": 1,
+        "bbb": 1,
+        "b": 1,
+        "": -3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 1,
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 8,
+              "aaa": 16,
+              "aa": 12,
+              "a": 6,
+              "": 1,
+              "ab": 2,
+              "b": 5,
+              "bbb": 4,
+              "bb": 6
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 4,
+              "aaa": 8,
+              "aa": 6,
+              "a": 4,
+              "": 8,
+              "ab": 2,
+              "b": 29,
+              "bbb": 16,
+              "bb": 36
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "b": 0
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 2,
+              "aaa": 4,
+              "aa": 3,
+              "a": 2,
+              "": 4,
+              "ab": 2,
+              "b": 29,
+              "bbb": 64,
+              "bb": 72
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": 1,
+        "bbb": 1,
+        "b": 1,
+        "": -3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [
+          {
+            "modulus": 9,
+            "residues": {
+              "a": 0,
+              "b": 0
+            },
+            "factor": 3,
+            "poly": {
+              "aaaa": 27,
+              "ab": 3,
+              "a": 1,
+              "bbb": 9,
+              "b": 1,
+              "": -1
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": 1,
+        "bbb": 1,
+        "b": 1,
+        "": -3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": 1,
+        "bbb": 1,
+        "b": 1,
+        "": -3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E131016_115": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 1,
+        "bb": -1,
+        "b": -1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 1,
+        "bb": -1,
+        "b": -1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 1,
+        "bb": -1,
+        "b": -1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 1,
+        "bb": -1,
+        "b": -1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E1703208_5": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": 1,
+        "bbb": 1,
+        "b": -1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 1,
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 8,
+              "aaa": 16,
+              "aa": 12,
+              "a": 6,
+              "": 3,
+              "ab": 2,
+              "b": 3,
+              "bbb": 4,
+              "bb": 6
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 4,
+              "aaa": 8,
+              "aa": 6,
+              "a": 4,
+              "": 8,
+              "ab": 2,
+              "b": 27,
+              "bbb": 16,
+              "bb": 36
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "b": 0
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 2,
+              "aaa": 4,
+              "aa": 3,
+              "a": 2,
+              "": 4,
+              "ab": 2,
+              "b": 27,
+              "bbb": 64,
+              "bb": 72
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": 1,
+        "bbb": 1,
+        "b": -1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": 1,
+        "bbb": 1,
+        "b": -1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [
+          {
+            "modulus": 25,
+            "residues": {
+              "a": 3,
+              "b": 3
+            },
+            "factor": 5,
+            "poly": {
+              "aaaa": 125,
+              "aaa": 300,
+              "aa": 270,
+              "a": 112,
+              "": 24,
+              "ab": 5,
+              "b": 29,
+              "bbb": 25,
+              "bb": 45
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": 1,
+        "bbb": 1,
+        "b": -1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E17326866_1": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 1,
+        "bb": 2,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 1,
+        "bb": 2,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 1,
+        "bb": 2,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 1,
+        "bb": 2,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E212901_32": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": 1,
+        "bbb": 1,
+        "": -5
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 0,
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 8,
+              "ab": 2,
+              "a": 2,
+              "bbb": 4,
+              "bb": 6,
+              "b": 3,
+              "": -2
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "b": 0
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 4,
+              "ab": 2,
+              "a": 1,
+              "bbb": 16,
+              "bb": 12,
+              "b": 3,
+              "": -1
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": 1,
+        "bbb": 1,
+        "": -5
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [
+          {
+            "modulus": 9,
+            "residues": {
+              "a": 1,
+              "b": 0
+            },
+            "factor": 3,
+            "poly": {
+              "aaaa": 27,
+              "aaa": 36,
+              "aa": 18,
+              "a": 5,
+              "": -1,
+              "ab": 3,
+              "b": 1,
+              "bbb": 9
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": 1,
+        "bbb": 1,
+        "": -5
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": 1,
+        "bbb": 1,
+        "": -5
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E2270944_3": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": -1,
+        "bbb": 1,
+        "": 5
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 0,
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 8,
+              "ab": 2,
+              "bbb": 4,
+              "bb": 6,
+              "b": 3,
+              "": 3
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 4,
+              "ab": 2,
+              "a": 1,
+              "bbb": 16,
+              "bb": 36,
+              "b": 27,
+              "": 8
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": -1,
+        "bbb": 1,
+        "": 5
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [
+          {
+            "modulus": 9,
+            "residues": {
+              "a": 1,
+              "b": 2
+            },
+            "factor": 3,
+            "poly": {
+              "aaaa": 27,
+              "aaa": 36,
+              "aa": 18,
+              "a": 5,
+              "": 5,
+              "ab": 3,
+              "b": 13,
+              "bbb": 9,
+              "bb": 18
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": -1,
+        "bbb": 1,
+        "": 5
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": -1,
+        "bbb": 1,
+        "": 5
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E3974152_1": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "aa": 1,
+        "ab": 1,
+        "bbb": 1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 0,
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 8,
+              "aa": 2,
+              "ab": 2,
+              "a": 1,
+              "bbb": 4,
+              "bb": 6,
+              "b": 3,
+              "": 2
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "aa": 1,
+        "ab": 1,
+        "bbb": 1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [
+          {
+            "modulus": 9,
+            "residues": {
+              "a": 1,
+              "b": 2
+            },
+            "factor": 3,
+            "poly": {
+              "aaaa": 27,
+              "aaa": 36,
+              "aa": 21,
+              "a": 8,
+              "": 5,
+              "ab": 3,
+              "b": 13,
+              "bbb": 9,
+              "bb": 18
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "aa": 1,
+        "ab": 1,
+        "bbb": 1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "aa": 1,
+        "ab": 1,
+        "bbb": 1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E5109624_1": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": 2,
+        "bbb": 1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": 2,
+        "bbb": 1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": 2,
+        "bbb": 1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": 2,
+        "bbb": 1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E567736_23": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "bbb": 1,
+        "bb": -1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 1,
+              "b": 0
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 8,
+              "aaa": 16,
+              "aa": 12,
+              "a": 4,
+              "": 2,
+              "ab": 2,
+              "b": 1,
+              "bbb": 4,
+              "bb": -2
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "b": 0
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 4,
+              "aaa": 8,
+              "aa": 6,
+              "a": 2,
+              "": 1,
+              "ab": 2,
+              "b": 1,
+              "bbb": 16,
+              "bb": -4
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 2,
+              "aaa": 4,
+              "aa": 3,
+              "a": 2,
+              "": 7,
+              "ab": 2,
+              "b": 41,
+              "bbb": 64,
+              "bb": 88
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "bbb": 1,
+        "bb": -1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "bbb": 1,
+        "bb": -1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "bbb": 1,
+        "bb": -1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E7860960_1": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 2,
+        "bbb": 1,
+        "b": 1,
+        "": 5
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 4,
+            "residues": {
+              "a": 1,
+              "b": 0
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 8,
+              "aaa": 16,
+              "aa": 12,
+              "a": 6,
+              "": 4,
+              "bbb": 4,
+              "b": 1
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "b": 0
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 4,
+              "aaa": 8,
+              "aa": 6,
+              "a": 3,
+              "": 2,
+              "bbb": 16,
+              "b": 1
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 2,
+        "bbb": 1,
+        "b": 1,
+        "": 5
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 2,
+        "bbb": 1,
+        "b": 1,
+        "": 5
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 2,
+        "bbb": 1,
+        "b": 1,
+        "": 5
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E9040104_1": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 2,
+        "bbb": 1,
+        "bb": 1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 4,
+            "residues": {
+              "a": 1,
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 8,
+              "aaa": 16,
+              "aa": 12,
+              "a": 6,
+              "": 4,
+              "bbb": 4,
+              "bb": 8,
+              "b": 5
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "b": 0
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 4,
+              "aaa": 8,
+              "aa": 6,
+              "a": 3,
+              "": 2,
+              "bbb": 16,
+              "bb": 16,
+              "b": 5
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 2,
+        "bbb": 1,
+        "bb": 1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 2,
+        "bbb": 1,
+        "bb": 1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 2,
+        "bbb": 1,
+        "bb": 1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E9083776_1": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "bbb": 1,
+        "": 7
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "bbb": 1,
+        "": 7
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "bbb": 1,
+        "": 7
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "bbb": 1,
+        "": 7
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E993538_5": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "aa": 1,
+        "ab": 1,
+        "bbb": 1,
+        "b": -1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 1,
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 8,
+              "aaa": 16,
+              "aa": 14,
+              "a": 7,
+              "": 2,
+              "ab": 2,
+              "b": 3,
+              "bbb": 4,
+              "bb": 6
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "aa": 1,
+        "ab": 1,
+        "bbb": 1,
+        "b": -1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [
+          {
+            "modulus": 9,
+            "residues": {
+              "a": 2,
+              "b": 0
+            },
+            "factor": 3,
+            "poly": {
+              "aaaa": 27,
+              "aaa": 72,
+              "aa": 75,
+              "a": 36,
+              "": 7,
+              "ab": 3,
+              "b": 1,
+              "bbb": 9
+            }
+          },
+          {
+            "modulus": 3,
+            "residues": {
+              "b": 2
+            },
+            "factor": 3,
+            "poly": {
+              "aaaa": 9,
+              "aaa": 24,
+              "aa": 25,
+              "a": 14,
+              "": 27,
+              "ab": 3,
+              "b": 109,
+              "bbb": 81,
+              "bb": 162
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "aa": 1,
+        "ab": 1,
+        "bbb": 1,
+        "b": -1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "aa": 1,
+        "ab": 1,
+        "bbb": 1,
+        "b": -1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E10565354059_10": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 4,
+        "ab": 1,
+        "bbb": 1,
+        "b": -1,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 1,
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 32,
+              "aaa": 64,
+              "aa": 48,
+              "a": 17,
+              "": 2,
+              "ab": 2,
+              "b": 3,
+              "bbb": 4,
+              "bb": 6
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 4,
+        "ab": 1,
+        "bbb": 1,
+        "b": -1,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 4,
+        "ab": 1,
+        "bbb": 1,
+        "b": -1,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 4,
+        "ab": 1,
+        "bbb": 1,
+        "b": -1,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E11070852_1": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 2,
+        "a": 1,
+        "bbb": 1,
+        "": 2
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 2,
+        "a": 1,
+        "bbb": 1,
+        "": 2
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [
+          {
+            "modulus": 9,
+            "residues": {
+              "a": 2,
+              "b": 2
+            },
+            "factor": 3,
+            "poly": {
+              "aaaa": 27,
+              "aaa": 72,
+              "aa": 72,
+              "a": 37,
+              "": 12,
+              "ab": 6,
+              "b": 16,
+              "bbb": 9,
+              "bb": 18
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 2,
+        "a": 1,
+        "bbb": 1,
+        "": 2
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 2,
+        "a": 1,
+        "bbb": 1,
+        "": 2
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E112837530_1": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "a": 1,
+        "bbb": 1,
+        "b": 1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 1,
+              "b": 0
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 16,
+              "aaa": 32,
+              "aa": 24,
+              "a": 9,
+              "": 2,
+              "ab": 2,
+              "b": 2,
+              "bbb": 4
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 0
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 128,
+              "aaa": 128,
+              "aa": 48,
+              "a": 9,
+              "": 1,
+              "ab": 2,
+              "b": 1,
+              "bbb": 2
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "a": 1,
+        "bbb": 1,
+        "b": 1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [
+          {
+            "modulus": 9,
+            "residues": {
+              "a": 0,
+              "b": 1
+            },
+            "factor": 3,
+            "poly": {
+              "aaaa": 54,
+              "ab": 3,
+              "a": 2,
+              "bbb": 9,
+              "bb": 9,
+              "b": 4,
+              "": 1
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "a": 1,
+        "bbb": 1,
+        "b": 1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "a": 1,
+        "bbb": 1,
+        "b": 1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E1331996_5": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "abb": 1,
+        "bbb": 1,
+        "b": -1,
+        "": 2
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "abb": 1,
+        "bbb": 1,
+        "b": -1,
+        "": 2
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "abb": 1,
+        "bbb": 1,
+        "b": -1,
+        "": 2
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "abb": 1,
+        "bbb": 1,
+        "b": -1,
+        "": 2
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E13494648_5": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 2,
+        "b": -1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 2,
+        "b": -1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 2,
+        "b": -1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 2,
+        "b": -1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E1403272_1": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaaa": 1,
+        "ab": 1,
+        "bbb": 1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaaa": 1,
+        "ab": 1,
+        "bbb": 1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [
+          {
+            "modulus": 9,
+            "residues": {
+              "a": 1,
+              "b": 1
+            },
+            "factor": 3,
+            "poly": {
+              "aaaaa": 81,
+              "aaaa": 135,
+              "aaa": 90,
+              "aa": 30,
+              "a": 6,
+              "": 2,
+              "ab": 3,
+              "b": 4,
+              "bbb": 9,
+              "bb": 9
+            }
+          },
+          {
+            "modulus": 3,
+            "residues": {
+              "b": 1
+            },
+            "factor": 3,
+            "poly": {
+              "aaaaa": 27,
+              "aaaa": 45,
+              "aaa": 30,
+              "aa": 10,
+              "a": 3,
+              "": 8,
+              "ab": 3,
+              "b": 49,
+              "bbb": 81,
+              "bb": 108
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaaa": 1,
+        "ab": 1,
+        "bbb": 1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaaa": 1,
+        "ab": 1,
+        "bbb": 1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E14619202_3": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": -1,
+        "bbb": 2,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 1,
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 8,
+              "aaa": 16,
+              "aa": 12,
+              "a": 4,
+              "": 2,
+              "ab": 2,
+              "b": 7,
+              "bbb": 8,
+              "bb": 12
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "b": 0
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 4,
+              "aaa": 8,
+              "aa": 6,
+              "a": 2,
+              "": 1,
+              "ab": 2,
+              "b": 7,
+              "bbb": 32,
+              "bb": 24
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 2,
+              "aaa": 4,
+              "aa": 3,
+              "a": 2,
+              "": 32,
+              "ab": 2,
+              "b": 151,
+              "bbb": 128,
+              "bb": 240
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": -1,
+        "bbb": 2,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [
+          {
+            "modulus": 9,
+            "residues": {
+              "a": 2,
+              "b": 0
+            },
+            "factor": 3,
+            "poly": {
+              "aaaa": 27,
+              "aaa": 72,
+              "aa": 72,
+              "a": 31,
+              "": 5,
+              "ab": 3,
+              "b": 2,
+              "bbb": 18
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": -1,
+        "bbb": 2,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": -1,
+        "bbb": 2,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E15045004_1": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "bbb": 1,
+        "": 2
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "bbb": 1,
+        "": 2
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "bbb": 1,
+        "": 2
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "bbb": 1,
+        "": 2
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E15045004_3": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "a": -1,
+        "bbb": 1,
+        "": 2
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 0,
+              "b": 0
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 16,
+              "ab": 2,
+              "a": -1,
+              "bbb": 4,
+              "": 1
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 128,
+              "aaa": 256,
+              "aa": 192,
+              "a": 63,
+              "": 8,
+              "ab": 2,
+              "b": 1,
+              "bbb": 2
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "a": -1,
+        "bbb": 1,
+        "": 2
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [
+          {
+            "modulus": 9,
+            "residues": {
+              "a": 1,
+              "b": 0
+            },
+            "factor": 3,
+            "poly": {
+              "aaaa": 54,
+              "aaa": 72,
+              "aa": 36,
+              "a": 7,
+              "": 1,
+              "ab": 3,
+              "b": 1,
+              "bbb": 9
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "a": -1,
+        "bbb": 1,
+        "": 2
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "a": -1,
+        "bbb": 1,
+        "": 2
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E1505777806_3": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": -1,
+        "bbb": 3,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 0,
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 8,
+              "ab": 2,
+              "bbb": 12,
+              "bb": 18,
+              "b": 9,
+              "": 2
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "b": 0
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 4,
+              "ab": 2,
+              "bbb": 48,
+              "bb": 36,
+              "b": 9,
+              "": 1
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 2,
+              "ab": 2,
+              "a": 1,
+              "bbb": 192,
+              "bb": 360,
+              "b": 225,
+              "": 47
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": -1,
+        "bbb": 3,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": -1,
+        "bbb": 3,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": -1,
+        "bbb": 3,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E15800490_53": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": -1,
+        "a": 2,
+        "bbbb": 2,
+        "b": 1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": -1,
+        "a": 2,
+        "bbbb": 2,
+        "b": 1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [
+          {
+            "modulus": 3,
+            "residues": {
+              "a": 1,
+              "b": 2
+            },
+            "factor": 3,
+            "poly": {
+              "aaaa": -27,
+              "aaa": -36,
+              "aa": -18,
+              "a": -2,
+              "": 12,
+              "bbbb": 54,
+              "bbb": 144,
+              "bb": 144,
+              "b": 65
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": -1,
+        "a": 2,
+        "bbbb": 2,
+        "b": 1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": -1,
+        "a": 2,
+        "bbbb": 2,
+        "b": 1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E1645404064616962_1": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "bbb": 6,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 1,
+              "b": 0
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 8,
+              "aaa": 16,
+              "aa": 12,
+              "a": 4,
+              "": 1,
+              "ab": 2,
+              "b": 1,
+              "bbb": 24
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 4,
+              "aaa": 8,
+              "aa": 6,
+              "a": 3,
+              "": 13,
+              "ab": 2,
+              "b": 73,
+              "bbb": 96,
+              "bb": 144
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "bbb": 6,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "bbb": 6,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "bbb": 6,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E17895590079_46": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 4,
+        "bb": -1,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 4,
+        "bb": -1,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 4,
+        "bb": -1,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 4,
+        "bb": -1,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E1937044265_2": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "bbb": 2,
+        "b": 1,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 0,
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 16,
+              "ab": 2,
+              "a": 1,
+              "bbb": 8,
+              "bb": 12,
+              "b": 7,
+              "": 1
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "bbb": 2,
+        "b": 1,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "bbb": 2,
+        "b": 1,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "bbb": 2,
+        "b": 1,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E1993463030_1": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 3,
+        "ab": 1,
+        "bbb": 1,
+        "b": 1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 1,
+              "b": 0
+            },
+            "factor": 4,
+            "poly": {
+              "aaaa": 12,
+              "aaa": 24,
+              "aa": 18,
+              "a": 6,
+              "": 1,
+              "ab": 1,
+              "b": 1,
+              "bbb": 2
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 0,
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 96,
+              "aaa": 96,
+              "aa": 36,
+              "a": 7,
+              "": 2,
+              "ab": 2,
+              "b": 7,
+              "bbb": 8,
+              "bb": 12
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 3,
+        "ab": 1,
+        "bbb": 1,
+        "b": 1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 3,
+        "ab": 1,
+        "bbb": 1,
+        "b": 1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 3,
+        "ab": 1,
+        "bbb": 1,
+        "b": 1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E2014164429406309599_10": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 8,
+        "b": -1,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 8,
+        "b": -1,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 8,
+        "b": -1,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 8,
+        "b": -1,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E20532669209_2": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 3,
+        "ab": 1,
+        "bbb": 2,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 1,
+              "b": 0
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 24,
+              "aaa": 48,
+              "aa": 36,
+              "a": 12,
+              "": 1,
+              "ab": 2,
+              "b": 1,
+              "bbb": 8
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 12,
+              "aaa": 24,
+              "aa": 18,
+              "a": 7,
+              "": 5,
+              "ab": 2,
+              "b": 25,
+              "bbb": 32,
+              "bb": 48
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 3,
+        "ab": 1,
+        "bbb": 2,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 3,
+        "ab": 1,
+        "bbb": 2,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 3,
+        "ab": 1,
+        "bbb": 2,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E210853875_2": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 2,
+        "b": 3,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 2,
+        "b": 3,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 2,
+        "b": 3,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 2,
+        "b": 3,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E215888_13": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaaa": 1,
+        "ab": -1,
+        "bbb": 1,
+        "": 4
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 0,
+              "b": 0
+            },
+            "factor": 4,
+            "poly": {
+              "aaaaa": 8,
+              "ab": -1,
+              "bbb": 2,
+              "": 1
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 1,
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaaa": 128,
+              "aaaa": 320,
+              "aaa": 320,
+              "aa": 160,
+              "a": 39,
+              "": 5,
+              "ab": -2,
+              "b": 5,
+              "bbb": 8,
+              "bb": 12
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaaa": 1,
+        "ab": -1,
+        "bbb": 1,
+        "": 4
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaaa": 1,
+        "ab": -1,
+        "bbb": 1,
+        "": 4
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaaa": 1,
+        "ab": -1,
+        "bbb": 1,
+        "": 4
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E22567506_5": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "a": 1,
+        "bbb": 1,
+        "b": -1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 1,
+              "b": 0
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 16,
+              "aaa": 32,
+              "aa": 24,
+              "a": 9,
+              "": 2,
+              "ab": 2,
+              "bbb": 4
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 0
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 128,
+              "aaa": 128,
+              "aa": 48,
+              "a": 9,
+              "": 1,
+              "ab": 2,
+              "bbb": 2
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 1024,
+              "aaa": 2560,
+              "aa": 2400,
+              "a": 1001,
+              "": 157,
+              "ab": 2,
+              "b": 1,
+              "bbb": 1
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "a": 1,
+        "bbb": 1,
+        "b": -1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "a": 1,
+        "bbb": 1,
+        "b": -1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "a": 1,
+        "bbb": 1,
+        "b": -1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E2280317_4": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaaa": 1,
+        "ab": 2,
+        "bbb": 1,
+        "": -2
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 4,
+            "residues": {
+              "a": 1,
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaaa": 16,
+              "aaaa": 40,
+              "aaa": 40,
+              "aa": 20,
+              "a": 7,
+              "": 1,
+              "ab": 4,
+              "b": 5,
+              "bbb": 4,
+              "bb": 6
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaaa": 1,
+        "ab": 2,
+        "bbb": 1,
+        "": -2
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaaa": 1,
+        "ab": 2,
+        "bbb": 1,
+        "": -2
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaaa": 1,
+        "ab": 2,
+        "bbb": 1,
+        "": -2
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E232642671027_2": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": 1,
+        "bbb": 4,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 1,
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 8,
+              "aaa": 16,
+              "aa": 12,
+              "a": 6,
+              "": 3,
+              "ab": 2,
+              "b": 13,
+              "bbb": 16,
+              "bb": 24
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 4,
+              "aaa": 8,
+              "aa": 6,
+              "a": 4,
+              "": 28,
+              "ab": 2,
+              "b": 109,
+              "bbb": 64,
+              "bb": 144
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "b": 0
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 2,
+              "aaa": 4,
+              "aa": 3,
+              "a": 2,
+              "": 14,
+              "ab": 2,
+              "b": 109,
+              "bbb": 256,
+              "bb": 288
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": 1,
+        "bbb": 4,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": 1,
+        "bbb": 4,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": 1,
+        "bbb": 4,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E24381586290_1": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 4,
+        "a": 1,
+        "bbb": 1,
+        "b": 1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 4,
+        "a": 1,
+        "bbb": 1,
+        "b": 1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 4,
+        "a": 1,
+        "bbb": 1,
+        "b": 1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 4,
+        "a": 1,
+        "bbb": 1,
+        "b": 1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E2631135_2": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaaa": 1,
+        "ab": 1,
+        "a": 1,
+        "bbb": 1,
+        "b": 1,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 1,
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaaa": 16,
+              "aaaa": 40,
+              "aaa": 40,
+              "aa": 20,
+              "a": 7,
+              "": 2,
+              "ab": 2,
+              "b": 5,
+              "bbb": 4,
+              "bb": 6
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaaa": 1,
+        "ab": 1,
+        "a": 1,
+        "bbb": 1,
+        "b": 1,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [
+          {
+            "modulus": 9,
+            "residues": {
+              "a": 0,
+              "b": 2
+            },
+            "factor": 3,
+            "poly": {
+              "aaaaa": 81,
+              "ab": 3,
+              "a": 3,
+              "bbb": 9,
+              "bb": 18,
+              "b": 13,
+              "": 3
+            }
+          },
+          {
+            "modulus": 3,
+            "residues": {
+              "b": 0
+            },
+            "factor": 3,
+            "poly": {
+              "aaaaa": 27,
+              "ab": 3,
+              "a": 1,
+              "bbb": 81,
+              "bb": 54,
+              "b": 13,
+              "": 1
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaaa": 1,
+        "ab": 1,
+        "a": 1,
+        "bbb": 1,
+        "b": 1,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaaa": 1,
+        "ab": 1,
+        "a": 1,
+        "bbb": 1,
+        "b": 1,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E2633415_212": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": -1,
+        "a": 1,
+        "bbbb": 2,
+        "b": 1,
+        "": -2
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": -1,
+        "a": 1,
+        "bbbb": 2,
+        "b": 1,
+        "": -2
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [
+          {
+            "modulus": 3,
+            "residues": {
+              "a": 2,
+              "b": 2
+            },
+            "factor": 3,
+            "poly": {
+              "aaaa": -27,
+              "aaa": -72,
+              "aa": -72,
+              "a": -31,
+              "": 6,
+              "bbbb": 54,
+              "bbb": 144,
+              "bb": 144,
+              "b": 65
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": -1,
+        "a": 1,
+        "bbbb": 2,
+        "b": 1,
+        "": -2
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": -1,
+        "a": 1,
+        "bbbb": 2,
+        "b": 1,
+        "": -2
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E2806544_1": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaaa": 1,
+        "ab": 1,
+        "bbb": 1,
+        "": 4
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 0,
+              "b": 0
+            },
+            "factor": 4,
+            "poly": {
+              "aaaaa": 8,
+              "ab": 1,
+              "bbb": 2,
+              "": 1
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 1,
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaaa": 128,
+              "aaaa": 320,
+              "aaa": 320,
+              "aa": 160,
+              "a": 41,
+              "": 6,
+              "ab": 2,
+              "b": 7,
+              "bbb": 8,
+              "bb": 12
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaaa": 1,
+        "ab": 1,
+        "bbb": 1,
+        "": 4
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaaa": 1,
+        "ab": 1,
+        "bbb": 1,
+        "": 4
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaaa": 1,
+        "ab": 1,
+        "bbb": 1,
+        "": 4
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E30090008_1": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "bbb": 1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 0,
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 16,
+              "ab": 2,
+              "a": 1,
+              "bbb": 4,
+              "bb": 6,
+              "b": 3,
+              "": 2
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "bbb": 1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [
+          {
+            "modulus": 9,
+            "residues": {
+              "a": 1,
+              "b": 2
+            },
+            "factor": 3,
+            "poly": {
+              "aaaa": 54,
+              "aaa": 72,
+              "aa": 36,
+              "a": 10,
+              "": 5,
+              "ab": 3,
+              "b": 13,
+              "bbb": 9,
+              "bb": 18
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "bbb": 1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "bbb": 1,
+        "": 3
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E30706875_2": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 2,
+        "bbb": 1,
+        "b": 4,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 4,
+            "residues": {
+              "a": 0,
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 8,
+              "a": 2,
+              "bbb": 4,
+              "bb": 6,
+              "b": 7,
+              "": 2
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "b": 0
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 4,
+              "a": 1,
+              "bbb": 16,
+              "bb": 12,
+              "b": 7,
+              "": 1
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 2,
+        "bbb": 1,
+        "b": 4,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 2,
+        "bbb": 1,
+        "b": 4,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 2,
+        "bbb": 1,
+        "b": 4,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E3471924_5": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "a": 1,
+        "bbb": 1,
+        "b": -1,
+        "": 2
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "a": 1,
+        "bbb": 1,
+        "b": -1,
+        "": 2
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "a": 1,
+        "bbb": 1,
+        "b": -1,
+        "": 2
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "a": 1,
+        "bbb": 1,
+        "b": -1,
+        "": 2
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E35297894_5": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "abb": 1,
+        "bbb": 1,
+        "b": -1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 1,
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 16,
+              "aaa": 32,
+              "aa": 24,
+              "a": 9,
+              "": 2,
+              "abb": 4,
+              "ab": 4,
+              "bb": 8,
+              "b": 4,
+              "bbb": 4
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 0
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 128,
+              "aaa": 128,
+              "aa": 48,
+              "a": 9,
+              "": 1,
+              "abb": 4,
+              "ab": 4,
+              "bb": 4,
+              "b": 2,
+              "bbb": 2
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 1024,
+              "aaa": 2560,
+              "aa": 2400,
+              "a": 1001,
+              "": 157,
+              "abb": 4,
+              "bb": 4,
+              "ab": 4,
+              "b": 3,
+              "bbb": 1
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "abb": 1,
+        "bbb": 1,
+        "b": -1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "abb": 1,
+        "bbb": 1,
+        "b": -1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "abb": 1,
+        "bbb": 1,
+        "b": -1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E35791180158_23": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 4,
+        "bb": -1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 4,
+        "bb": -1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 4,
+        "bb": -1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 4,
+        "bb": -1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E37612510_3": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "a": -1,
+        "bbb": 1,
+        "b": 1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 1,
+              "b": 0
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 16,
+              "aaa": 32,
+              "aa": 24,
+              "a": 7,
+              "": 1,
+              "ab": 2,
+              "b": 2,
+              "bbb": 4
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 128,
+              "aaa": 384,
+              "aa": 432,
+              "a": 215,
+              "": 40,
+              "ab": 2,
+              "b": 2,
+              "bbb": 2
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 0
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 1024,
+              "aaa": 1536,
+              "aa": 864,
+              "a": 215,
+              "": 20,
+              "ab": 2,
+              "b": 1,
+              "bbb": 1
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "a": -1,
+        "bbb": 1,
+        "b": 1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "a": -1,
+        "bbb": 1,
+        "b": 1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "a": -1,
+        "bbb": 1,
+        "b": 1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E4028328858812619198_5": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 8,
+        "b": -1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 8,
+        "b": -1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 8,
+        "b": -1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 8,
+        "b": -1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E4110020521477_2": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "bbb": 4,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 1,
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 16,
+              "aaa": 32,
+              "aa": 24,
+              "a": 9,
+              "": 3,
+              "ab": 2,
+              "b": 13,
+              "bbb": 16,
+              "bb": 24
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "bbb": 4,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "bbb": 4,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "bbb": 4,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E421707750_1": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 2,
+        "b": 3,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 2,
+        "b": 3,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 2,
+        "b": 3,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 2,
+        "b": 3,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E4876317258_23": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 4,
+        "a": 1,
+        "bbb": 1,
+        "bb": -1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 4,
+        "a": 1,
+        "bbb": 1,
+        "bb": -1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 4,
+        "a": 1,
+        "bbb": 1,
+        "bb": -1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 4,
+        "a": 1,
+        "bbb": 1,
+        "bb": -1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E73096010_3": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": -1,
+        "bbb": 2,
+        "b": 1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 0,
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 8,
+              "ab": 2,
+              "bbb": 8,
+              "bb": 12,
+              "b": 7,
+              "": 2
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "b": 0
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 4,
+              "ab": 2,
+              "bbb": 32,
+              "bb": 24,
+              "b": 7,
+              "": 1
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 2,
+              "ab": 2,
+              "a": 1,
+              "bbb": 128,
+              "bb": 240,
+              "b": 151,
+              "": 32
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": -1,
+        "bbb": 2,
+        "b": 1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": -1,
+        "bbb": 2,
+        "b": 1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": -1,
+        "bbb": 2,
+        "b": 1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E7309601_18": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": -2,
+        "bbb": 2,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 1,
+              "b": 0
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 8,
+              "aaa": 16,
+              "aa": 12,
+              "a": 2,
+              "": -1,
+              "ab": 2,
+              "b": 1,
+              "bbb": 8
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 4,
+              "aaa": 8,
+              "aa": 6,
+              "a": 2,
+              "ab": 2,
+              "b": 25,
+              "bbb": 32,
+              "bb": 48,
+              "": 4
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "b": 0
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 2,
+              "aaa": 4,
+              "aa": 3,
+              "a": 1,
+              "ab": 2,
+              "b": 25,
+              "bbb": 128,
+              "bb": 96,
+              "": 2
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": -2,
+        "bbb": 2,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [
+          {
+            "modulus": 9,
+            "residues": {
+              "a": 2,
+              "b": 1
+            },
+            "factor": 3,
+            "poly": {
+              "aaaa": 27,
+              "aaa": 72,
+              "aa": 72,
+              "a": 31,
+              "": 5,
+              "ab": 3,
+              "b": 8,
+              "bbb": 18,
+              "bb": 18
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": -2,
+        "bbb": 2,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": -2,
+        "bbb": 2,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E752888903_6": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": -1,
+        "bbb": 3,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 0,
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 8,
+              "ab": 2,
+              "bbb": 12,
+              "bb": 18,
+              "b": 9,
+              "": 1
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 4,
+              "ab": 2,
+              "a": 1,
+              "bbb": 48,
+              "bb": 108,
+              "b": 81,
+              "": 20
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": -1,
+        "bbb": 3,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": -1,
+        "bbb": 3,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": -1,
+        "bbb": 3,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E77547557009_6": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": -1,
+        "bbb": 4,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 1,
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 8,
+              "aaa": 16,
+              "aa": 12,
+              "a": 4,
+              "": 2,
+              "ab": 2,
+              "b": 13,
+              "bbb": 16,
+              "bb": 24
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "b": 0
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 4,
+              "aaa": 8,
+              "aa": 6,
+              "a": 2,
+              "": 1,
+              "ab": 2,
+              "b": 13,
+              "bbb": 64,
+              "bb": 48
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 2,
+              "aaa": 4,
+              "aa": 3,
+              "a": 2,
+              "": 63,
+              "ab": 2,
+              "b": 301,
+              "bbb": 256,
+              "bb": 480
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": -1,
+        "bbb": 4,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [
+          {
+            "modulus": 9,
+            "residues": {
+              "a": 1,
+              "b": 2
+            },
+            "factor": 3,
+            "poly": {
+              "aaaa": 27,
+              "aaa": 36,
+              "aa": 18,
+              "a": 5,
+              "": 11,
+              "ab": 3,
+              "b": 49,
+              "bbb": 36,
+              "bb": 72
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": -1,
+        "bbb": 4,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "a": -1,
+        "bbb": 4,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E79806223718_1": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "bbb": 3,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 2,
+            "residues": {
+              "a": 0,
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": 16,
+              "ab": 2,
+              "a": 1,
+              "bbb": 12,
+              "bb": 18,
+              "b": 9,
+              "": 2
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "bbb": 3,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "bbb": 3,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "ab": 1,
+        "bbb": 3,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E8679810_23": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "a": 1,
+        "bbb": 1,
+        "bb": -1,
+        "b": 1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "a": 1,
+        "bbb": 1,
+        "bb": -1,
+        "b": 1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [
+          {
+            "modulus": 3,
+            "residues": {
+              "a": 2,
+              "b": 1
+            },
+            "factor": 3,
+            "poly": {
+              "aaaa": 54,
+              "aaa": 144,
+              "aa": 144,
+              "a": 65,
+              "": 12,
+              "bbb": 9,
+              "bb": 6,
+              "b": 2
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "a": 1,
+        "bbb": 1,
+        "bb": -1,
+        "b": 1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 2,
+        "a": 1,
+        "bbb": 1,
+        "bb": -1,
+        "b": 1,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E8687179650_1": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 3,
+        "b": 2,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 3,
+        "b": 2,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 3,
+        "b": 2,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 3,
+        "b": 2,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E88708750_1": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "bbb": 1,
+        "b": 4,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "bbb": 1,
+        "b": 4,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [
+          {
+            "modulus": 9,
+            "residues": {
+              "a": 0,
+              "b": 1
+            },
+            "factor": 3,
+            "poly": {
+              "aaaa": 27,
+              "ab": 3,
+              "a": 1,
+              "bbb": 9,
+              "bb": 9,
+              "b": 7,
+              "": 2
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "bbb": 1,
+        "b": 4,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "ab": 1,
+        "bbb": 1,
+        "b": 4,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E89477950395_2": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 4,
+        "b": 1,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 4,
+        "b": 1,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 4,
+        "b": 1,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": 1,
+        "a": 1,
+        "bbb": 4,
+        "b": 1,
+        "": -1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ],
+  "E980766_53": [
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": -1,
+        "a": 2,
+        "bbb": 1,
+        "bb": 2,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 2,
+        "steps": [
+          {
+            "modulus": 4,
+            "residues": {
+              "a": 0,
+              "b": 1
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": -8,
+              "a": 2,
+              "bbb": 4,
+              "bb": 10,
+              "b": 7,
+              "": 2
+            }
+          },
+          {
+            "modulus": 2,
+            "residues": {
+              "b": 0
+            },
+            "factor": 2,
+            "poly": {
+              "aaaa": -4,
+              "a": 1,
+              "bbb": 16,
+              "bb": 20,
+              "b": 7,
+              "": 1
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": -1,
+        "a": 2,
+        "bbb": 1,
+        "bb": 2,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 3,
+        "steps": [
+          {
+            "modulus": 3,
+            "residues": {
+              "a": 1,
+              "b": 2
+            },
+            "factor": 3,
+            "poly": {
+              "aaaa": -27,
+              "aaa": -36,
+              "aa": -18,
+              "a": -2,
+              "": 6,
+              "bbb": 9,
+              "bb": 24,
+              "b": 20
+            }
+          }
+        ],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": -1,
+        "a": 2,
+        "bbb": 1,
+        "bb": 2,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 5,
+        "steps": [],
+        "closed": false
+      }
+    },
+    {
+      "method": "dilation",
+      "poly": {
+        "aaaa": -1,
+        "a": 2,
+        "bbb": 1,
+        "bb": 2,
+        "": 1
+      },
+      "variables": "ab",
+      "args": [
+        0,
+        1
+      ],
+      "plan": {
+        "prime": 7,
+        "steps": [],
+        "closed": false
+      }
+    }
+  ]
+}

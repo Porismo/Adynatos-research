@@ -1,0 +1,1561 @@
+Claims.lean:47:12: error: Application type mismatch: The argument
+  Eq.refl (Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0))
+has type
+  Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0)
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (Int.neg_k 1)
+      (Int.Internal.Linear.Poly.add 1 4
+        (Int.Internal.Linear.Poly.add 1 3
+          (Int.Internal.Linear.Poly.add 1 2
+            (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num (-3)))))))
+      (Int.Internal.Linear.Poly.add (-1) 9
+        (Int.Internal.Linear.Poly.add 1 4
+          (Int.Internal.Linear.Poly.add 1 3
+            (Int.Internal.Linear.Poly.add 1 2
+              (Int.Internal.Linear.Poly.add 1 1
+                (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num (-3))))))))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx 1 1
+    (Int.Internal.Linear.Poly.add 1 4
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num (-3)))))))
+    (Int.Internal.Linear.Poly.add (-1) 9
+      (Int.Internal.Linear.Poly.add 1 4
+        (Int.Internal.Linear.Poly.add 1 3
+          (Int.Internal.Linear.Poly.add 1 2
+            (Int.Internal.Linear.Poly.add 1 1
+              (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num (-3))))))))
+    (Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0))
+    (Eq.refl (Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0)))
+Claims.lean:144:35: error: Application type mismatch: The argument
+  Eq.refl true
+has type
+  true = true
+but is expected to have type
+  Int.Internal.Linear.norm_eq_cert
+      ((((((Int.Internal.Linear.Expr.var 1).add (Int.Internal.Linear.Expr.var 2)).add
+                    (Int.Internal.Linear.Expr.var 4)).add
+                (Int.Internal.Linear.Expr.var 0)).add
+            (Int.Internal.Linear.Expr.var 3)).sub
+        (Int.Internal.Linear.Expr.num 3))
+      (Int.Internal.Linear.Expr.num 0)
+      (Int.Internal.Linear.Poly.add 1 4
+        (Int.Internal.Linear.Poly.add 1 3
+          (Int.Internal.Linear.Poly.add 1 2
+            (Int.Internal.Linear.Poly.add 1 1
+              (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num (-3))))))) =
+    true
+in the application
+  eagerReduce (Eq.refl true)
+'AdynatosClaim_E1064505_8' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Claims.lean:259:12: error: Application type mismatch: The argument
+  Eq.refl (Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0))
+has type
+  Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0)
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (Int.neg_k 1)
+      (Int.Internal.Linear.Poly.add 1 4
+        (Int.Internal.Linear.Poly.add (-1) 3
+          (Int.Internal.Linear.Poly.add 1 2
+            (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 3))))))
+      (Int.Internal.Linear.Poly.add (-1) 9
+        (Int.Internal.Linear.Poly.add 1 4
+          (Int.Internal.Linear.Poly.add (-1) 3
+            (Int.Internal.Linear.Poly.add 1 2
+              (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 3)))))))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx 1 1
+    (Int.Internal.Linear.Poly.add 1 4
+      (Int.Internal.Linear.Poly.add (-1) 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 3))))))
+    (Int.Internal.Linear.Poly.add (-1) 9
+      (Int.Internal.Linear.Poly.add 1 4
+        (Int.Internal.Linear.Poly.add (-1) 3
+          (Int.Internal.Linear.Poly.add 1 2
+            (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 3)))))))
+    (Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0))
+    (Eq.refl (Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0)))
+Claims.lean:358:35: error: Application type mismatch: The argument
+  Eq.refl true
+has type
+  true = true
+but is expected to have type
+  Int.Internal.Linear.norm_eq_cert
+      ((((((Int.Internal.Linear.Expr.var 1).add (Int.Internal.Linear.Expr.var 2)).add
+                    (Int.Internal.Linear.Expr.var 4)).add
+                (Int.Internal.Linear.Expr.var 0)).sub
+            (Int.Internal.Linear.Expr.var 3)).add
+        (Int.Internal.Linear.Expr.num 3))
+      (Int.Internal.Linear.Expr.num 0)
+      (Int.Internal.Linear.Poly.add 1 4
+        (Int.Internal.Linear.Poly.add (-1) 3
+          (Int.Internal.Linear.Poly.add 1 2
+            (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 3)))))) =
+    true
+in the application
+  eagerReduce (Eq.refl true)
+'AdynatosClaim_E1703208_5' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Claims.lean:469:12: error: Application type mismatch: The argument
+  Eq.refl (Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0))
+has type
+  Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0)
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (Int.neg_k 1)
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 2 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))))
+      (Int.Internal.Linear.Poly.add (-1) 8
+        (Int.Internal.Linear.Poly.add 1 3
+          (Int.Internal.Linear.Poly.add 2 2
+            (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx 1 1
+    (Int.Internal.Linear.Poly.add 1 3
+      (Int.Internal.Linear.Poly.add 2 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))))
+    (Int.Internal.Linear.Poly.add (-1) 8
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 2 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))))
+    (Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0))
+    (Eq.refl (Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0)))
+Claims.lean:480:14: error: Application type mismatch: The argument
+  Eq.refl
+    (Int.Internal.Linear.Poly.add 1 3
+      (Int.Internal.Linear.Poly.add 2 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))))
+has type
+  Int.Internal.Linear.Poly.add 1 3
+      (Int.Internal.Linear.Poly.add 2 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))) =
+    Int.Internal.Linear.Poly.add 1 3
+      (Int.Internal.Linear.Poly.add 2 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 3
+      (Int.Internal.Linear.Poly.add 2 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (-1).neg_k
+      (Int.Internal.Linear.Poly.add (-1) 4
+        (Int.Internal.Linear.Poly.add 1 3
+          (Int.Internal.Linear.Poly.add 2 2
+            (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))))
+      (Int.Internal.Linear.Poly.add 1 4 (Int.Internal.Linear.Poly.num 0))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx (-1) 1
+    (Int.Internal.Linear.Poly.add (-1) 4
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 2 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))))
+    (Int.Internal.Linear.Poly.add 1 4 (Int.Internal.Linear.Poly.num 0))
+    (Int.Internal.Linear.Poly.add 1 3
+      (Int.Internal.Linear.Poly.add 2 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))))
+    (Eq.refl
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 2 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))))
+'AdynatosClaim_E17326866_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Claims.lean:649:12: error: Application type mismatch: The argument
+  Eq.refl (Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0))
+has type
+  Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0)
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (Int.neg_k 1)
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num (-5))))))
+      (Int.Internal.Linear.Poly.add (-1) 8
+        (Int.Internal.Linear.Poly.add 1 3
+          (Int.Internal.Linear.Poly.add 1 2
+            (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num (-5)))))))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx 1 1
+    (Int.Internal.Linear.Poly.add 1 3
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num (-5))))))
+    (Int.Internal.Linear.Poly.add (-1) 8
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num (-5)))))))
+    (Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0))
+    (Eq.refl (Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0)))
+Claims.lean:732:35: error: Application type mismatch: The argument
+  Eq.refl true
+has type
+  true = true
+but is expected to have type
+  Int.Internal.Linear.norm_eq_cert
+      (((((Int.Internal.Linear.Expr.var 1).add (Int.Internal.Linear.Expr.var 2)).add
+                (Int.Internal.Linear.Expr.var 3)).add
+            (Int.Internal.Linear.Expr.var 0)).sub
+        (Int.Internal.Linear.Expr.num 5))
+      (Int.Internal.Linear.Expr.num 0)
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num (-5)))))) =
+    true
+in the application
+  eagerReduce (Eq.refl true)
+'AdynatosClaim_E212901_32' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Claims.lean:831:12: error: Application type mismatch: The argument
+  Eq.refl (Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0))
+has type
+  Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0)
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (Int.neg_k 1)
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add (-1) 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 5)))))
+      (Int.Internal.Linear.Poly.add (-1) 8
+        (Int.Internal.Linear.Poly.add 1 3
+          (Int.Internal.Linear.Poly.add 1 2
+            (Int.Internal.Linear.Poly.add (-1) 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 5))))))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx 1 1
+    (Int.Internal.Linear.Poly.add 1 3
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add (-1) 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 5)))))
+    (Int.Internal.Linear.Poly.add (-1) 8
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add (-1) 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 5))))))
+    (Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0))
+    (Eq.refl (Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0)))
+Claims.lean:914:35: error: Application type mismatch: The argument
+  Eq.refl true
+has type
+  true = true
+but is expected to have type
+  Int.Internal.Linear.norm_eq_cert
+      (((((Int.Internal.Linear.Expr.var 1).add (Int.Internal.Linear.Expr.var 2)).sub
+                (Int.Internal.Linear.Expr.var 3)).add
+            (Int.Internal.Linear.Expr.var 0)).add
+        (Int.Internal.Linear.Expr.num 5))
+      (Int.Internal.Linear.Expr.num 0)
+      (Int.Internal.Linear.Poly.add (-1) 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 5))))) =
+    true
+in the application
+  eagerReduce (Eq.refl true)
+'AdynatosClaim_E2270944_3' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Claims.lean:1010:12: error: Application type mismatch: The argument
+  Eq.refl (Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0))
+has type
+  Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0)
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (Int.neg_k 1)
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add (-1) 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 3)))))
+      (Int.Internal.Linear.Poly.add (-1) 9
+        (Int.Internal.Linear.Poly.add 1 3
+          (Int.Internal.Linear.Poly.add 1 2
+            (Int.Internal.Linear.Poly.add (-1) 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 3))))))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx 1 1
+    (Int.Internal.Linear.Poly.add 1 3
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add (-1) 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 3)))))
+    (Int.Internal.Linear.Poly.add (-1) 9
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add (-1) 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 3))))))
+    (Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0))
+    (Eq.refl (Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0)))
+Claims.lean:1094:35: error: Application type mismatch: The argument
+  Eq.refl true
+has type
+  true = true
+but is expected to have type
+  Int.Internal.Linear.norm_eq_cert
+      (((((Int.Internal.Linear.Expr.var 2).add (Int.Internal.Linear.Expr.var 3)).add
+                (Int.Internal.Linear.Expr.var 0)).sub
+            (Int.Internal.Linear.Expr.var 1)).add
+        (Int.Internal.Linear.Expr.num 3))
+      (Int.Internal.Linear.Expr.num 0)
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add (-1) 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 3))))) =
+    true
+in the application
+  eagerReduce (Eq.refl true)
+'AdynatosClaim_E567736_23' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Claims.lean:1189:12: error: Application type mismatch: The argument
+  Eq.refl (Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0))
+has type
+  Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0)
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (Int.neg_k 1)
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 2 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 5)))))
+      (Int.Internal.Linear.Poly.add (-1) 7
+        (Int.Internal.Linear.Poly.add 1 3
+          (Int.Internal.Linear.Poly.add 1 2
+            (Int.Internal.Linear.Poly.add 2 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 5))))))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx 1 1
+    (Int.Internal.Linear.Poly.add 1 3
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 2 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 5)))))
+    (Int.Internal.Linear.Poly.add (-1) 7
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 2 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 5))))))
+    (Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0))
+    (Eq.refl (Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0)))
+Claims.lean:1200:14: error: Application type mismatch: The argument
+  Eq.refl
+    (Int.Internal.Linear.Poly.add 1 3
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 2 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 5)))))
+has type
+  Int.Internal.Linear.Poly.add 1 3
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 2 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 5)))) =
+    Int.Internal.Linear.Poly.add 1 3
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 2 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 5))))
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 3
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 2 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 5)))) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (-1).neg_k
+      (Int.Internal.Linear.Poly.add (-1) 4
+        (Int.Internal.Linear.Poly.add 1 3
+          (Int.Internal.Linear.Poly.add 1 2
+            (Int.Internal.Linear.Poly.add 2 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 5))))))
+      (Int.Internal.Linear.Poly.add 1 4 (Int.Internal.Linear.Poly.num 0))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx (-1) 1
+    (Int.Internal.Linear.Poly.add (-1) 4
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 2 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 5))))))
+    (Int.Internal.Linear.Poly.add 1 4 (Int.Internal.Linear.Poly.num 0))
+    (Int.Internal.Linear.Poly.add 1 3
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 2 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 5)))))
+    (Eq.refl
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 2 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 5))))))
+'AdynatosClaim_E7860960_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Claims.lean:1376:12: error: Application type mismatch: The argument
+  Eq.refl (Int.Internal.Linear.Poly.add 1 11 (Int.Internal.Linear.Poly.num 0))
+has type
+  Int.Internal.Linear.Poly.add 1 11 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.add 1 11 (Int.Internal.Linear.Poly.num 0)
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 11 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (Int.neg_k 1)
+      (Int.Internal.Linear.Poly.add 1 6
+        (Int.Internal.Linear.Poly.add (-1) 3
+          (Int.Internal.Linear.Poly.add 1 2
+            (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))))
+      (Int.Internal.Linear.Poly.add (-1) 11
+        (Int.Internal.Linear.Poly.add 1 6
+          (Int.Internal.Linear.Poly.add (-1) 3
+            (Int.Internal.Linear.Poly.add 1 2
+              (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))))))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx 1 1
+    (Int.Internal.Linear.Poly.add 1 6
+      (Int.Internal.Linear.Poly.add (-1) 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))))
+    (Int.Internal.Linear.Poly.add (-1) 11
+      (Int.Internal.Linear.Poly.add 1 6
+        (Int.Internal.Linear.Poly.add (-1) 3
+          (Int.Internal.Linear.Poly.add 1 2
+            (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))))))
+    (Int.Internal.Linear.Poly.add 1 11 (Int.Internal.Linear.Poly.num 0))
+    (Eq.refl (Int.Internal.Linear.Poly.add 1 11 (Int.Internal.Linear.Poly.num 0)))
+Claims.lean:1474:35: error: Application type mismatch: The argument
+  Eq.refl true
+has type
+  true = true
+but is expected to have type
+  Int.Internal.Linear.norm_eq_cert
+      ((((((Int.Internal.Linear.Expr.var 1).add (Int.Internal.Linear.Expr.var 2)).add
+                    (Int.Internal.Linear.Expr.var 3)).add
+                (Int.Internal.Linear.Expr.var 0)).sub
+            (Int.Internal.Linear.Expr.var 4)).add
+        (Int.Internal.Linear.Expr.num 1))
+      (Int.Internal.Linear.Expr.num 0)
+      (Int.Internal.Linear.Poly.add (-1) 4
+        (Int.Internal.Linear.Poly.add 1 3
+          (Int.Internal.Linear.Poly.add 1 2
+            (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))))) =
+    true
+in the application
+  eagerReduce (Eq.refl true)
+'AdynatosClaim_E993538_5' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Claims.lean:1583:12: error: Application type mismatch: The argument
+  Eq.refl (Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0))
+has type
+  Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0)
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (Int.neg_k 1)
+      (Int.Internal.Linear.Poly.add 1 5
+        (Int.Internal.Linear.Poly.add (-1) 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 4 0 (Int.Internal.Linear.Poly.num (-1))))))
+      (Int.Internal.Linear.Poly.add (-1) 9
+        (Int.Internal.Linear.Poly.add 1 5
+          (Int.Internal.Linear.Poly.add (-1) 2
+            (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 4 0 (Int.Internal.Linear.Poly.num (-1)))))))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx 1 1
+    (Int.Internal.Linear.Poly.add 1 5
+      (Int.Internal.Linear.Poly.add (-1) 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 4 0 (Int.Internal.Linear.Poly.num (-1))))))
+    (Int.Internal.Linear.Poly.add (-1) 9
+      (Int.Internal.Linear.Poly.add 1 5
+        (Int.Internal.Linear.Poly.add (-1) 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 4 0 (Int.Internal.Linear.Poly.num (-1)))))))
+    (Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0))
+    (Eq.refl (Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0)))
+Claims.lean:1668:35: error: Application type mismatch: The argument
+  Eq.refl true
+has type
+  true = true
+but is expected to have type
+  Int.Internal.Linear.norm_eq_cert
+      (((((Int.Internal.Linear.Expr.mulL 4 (Int.Internal.Linear.Expr.var 1)).add (Int.Internal.Linear.Expr.var 2)).add
+                (Int.Internal.Linear.Expr.var 0)).sub
+            (Int.Internal.Linear.Expr.var 3)).sub
+        (Int.Internal.Linear.Expr.num 1))
+      (Int.Internal.Linear.Expr.num 0)
+      (Int.Internal.Linear.Poly.add (-1) 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 4 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num (-1)))))) =
+    true
+in the application
+  eagerReduce (Eq.refl true)
+'AdynatosClaim_E10565354059_10' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Claims.lean:1762:12: error: Application type mismatch: The argument
+  Eq.refl (Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0))
+has type
+  Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0)
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (Int.neg_k 1)
+      (Int.Internal.Linear.Poly.add 2 5
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 2)))))
+      (Int.Internal.Linear.Poly.add (-1) 8
+        (Int.Internal.Linear.Poly.add 2 5
+          (Int.Internal.Linear.Poly.add 1 2
+            (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 2))))))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx 1 1
+    (Int.Internal.Linear.Poly.add 2 5
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 2)))))
+    (Int.Internal.Linear.Poly.add (-1) 8
+      (Int.Internal.Linear.Poly.add 2 5
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 2))))))
+    (Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0))
+    (Eq.refl (Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0)))
+Claims.lean:1773:14: error: Application type mismatch: The argument
+  Eq.refl
+    (Int.Internal.Linear.Poly.add 2 5
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 2)))))
+has type
+  Int.Internal.Linear.Poly.add 2 5
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 2)))) =
+    Int.Internal.Linear.Poly.add 2 5
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 2))))
+but is expected to have type
+  Int.Internal.Linear.Poly.add 2 5
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 2)))) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (-1).neg_k
+      (Int.Internal.Linear.Poly.add 2 5
+        (Int.Internal.Linear.Poly.add (-1) 4
+          (Int.Internal.Linear.Poly.add 1 2
+            (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 2))))))
+      (Int.Internal.Linear.Poly.add 1 4 (Int.Internal.Linear.Poly.num 0))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx (-1) 1
+    (Int.Internal.Linear.Poly.add 2 5
+      (Int.Internal.Linear.Poly.add (-1) 4
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 2))))))
+    (Int.Internal.Linear.Poly.add 1 4 (Int.Internal.Linear.Poly.num 0))
+    (Int.Internal.Linear.Poly.add 2 5
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 2)))))
+    (Eq.refl
+      (Int.Internal.Linear.Poly.add 2 5
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 2))))))
+'AdynatosClaim_E11070852_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Claims.lean:1947:12: error: Application type mismatch: The argument
+  Eq.refl (Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0))
+has type
+  Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0)
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (Int.neg_k 1)
+      (Int.Internal.Linear.Poly.add 1 4
+        (Int.Internal.Linear.Poly.add 1 3
+          (Int.Internal.Linear.Poly.add 1 2
+            (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num 1))))))
+      (Int.Internal.Linear.Poly.add (-1) 9
+        (Int.Internal.Linear.Poly.add 1 4
+          (Int.Internal.Linear.Poly.add 1 3
+            (Int.Internal.Linear.Poly.add 1 2
+              (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num 1)))))))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx 1 1
+    (Int.Internal.Linear.Poly.add 1 4
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num 1))))))
+    (Int.Internal.Linear.Poly.add (-1) 9
+      (Int.Internal.Linear.Poly.add 1 4
+        (Int.Internal.Linear.Poly.add 1 3
+          (Int.Internal.Linear.Poly.add 1 2
+            (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num 1)))))))
+    (Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0))
+    (Eq.refl (Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0)))
+Claims.lean:1961:14: error: Application type mismatch: The argument
+  Eq.refl
+    (Int.Internal.Linear.Poly.add 1 4
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num 1))))))
+has type
+  Int.Internal.Linear.Poly.add 1 4
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num 1))))) =
+    Int.Internal.Linear.Poly.add 1 4
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num 1)))))
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 4
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num 1))))) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (-1).neg_k
+      (Int.Internal.Linear.Poly.add (-1) 5
+        (Int.Internal.Linear.Poly.add 1 4
+          (Int.Internal.Linear.Poly.add 1 3
+            (Int.Internal.Linear.Poly.add 1 2
+              (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num 1)))))))
+      (Int.Internal.Linear.Poly.add 1 5 (Int.Internal.Linear.Poly.num 0))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx (-1) 1
+    (Int.Internal.Linear.Poly.add (-1) 5
+      (Int.Internal.Linear.Poly.add 1 4
+        (Int.Internal.Linear.Poly.add 1 3
+          (Int.Internal.Linear.Poly.add 1 2
+            (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num 1)))))))
+    (Int.Internal.Linear.Poly.add 1 5 (Int.Internal.Linear.Poly.num 0))
+    (Int.Internal.Linear.Poly.add 1 4
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num 1))))))
+    (Eq.refl
+      (Int.Internal.Linear.Poly.add 1 4
+        (Int.Internal.Linear.Poly.add 1 3
+          (Int.Internal.Linear.Poly.add 1 2
+            (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num 1)))))))
+'AdynatosClaim_E112837530_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Claims.lean:2159:12: error: Application type mismatch: The argument
+  Eq.refl (Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0))
+has type
+  Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0)
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (Int.neg_k 1)
+      (Int.Internal.Linear.Poly.add 1 5
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add (-1) 0 (Int.Internal.Linear.Poly.num 2)))))
+      (Int.Internal.Linear.Poly.add (-1) 9
+        (Int.Internal.Linear.Poly.add 1 5
+          (Int.Internal.Linear.Poly.add 1 2
+            (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add (-1) 0 (Int.Internal.Linear.Poly.num 2))))))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx 1 1
+    (Int.Internal.Linear.Poly.add 1 5
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add (-1) 0 (Int.Internal.Linear.Poly.num 2)))))
+    (Int.Internal.Linear.Poly.add (-1) 9
+      (Int.Internal.Linear.Poly.add 1 5
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add (-1) 0 (Int.Internal.Linear.Poly.num 2))))))
+    (Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0))
+    (Eq.refl (Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0)))
+Claims.lean:2242:35: error: Application type mismatch: The argument
+  Eq.refl true
+has type
+  true = true
+but is expected to have type
+  Int.Internal.Linear.norm_eq_cert
+      (((((Int.Internal.Linear.Expr.var 1).add (Int.Internal.Linear.Expr.var 2)).add
+                (Int.Internal.Linear.Expr.var 0)).sub
+            (Int.Internal.Linear.Expr.var 3)).add
+        (Int.Internal.Linear.Expr.num 2))
+      (Int.Internal.Linear.Expr.num 0)
+      (Int.Internal.Linear.Poly.add (-1) 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 2))))) =
+    true
+in the application
+  eagerReduce (Eq.refl true)
+'AdynatosClaim_E1331996_5' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Claims.lean:2339:12: error: Application type mismatch: The argument
+  Eq.refl (Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0))
+has type
+  Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0)
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (Int.neg_k 1)
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 2 2
+          (Int.Internal.Linear.Poly.add (-1) 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))))
+      (Int.Internal.Linear.Poly.add (-1) 8
+        (Int.Internal.Linear.Poly.add 1 3
+          (Int.Internal.Linear.Poly.add 2 2
+            (Int.Internal.Linear.Poly.add (-1) 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx 1 1
+    (Int.Internal.Linear.Poly.add 1 3
+      (Int.Internal.Linear.Poly.add 2 2
+        (Int.Internal.Linear.Poly.add (-1) 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))))
+    (Int.Internal.Linear.Poly.add (-1) 8
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 2 2
+          (Int.Internal.Linear.Poly.add (-1) 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))))
+    (Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0))
+    (Eq.refl (Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0)))
+Claims.lean:2422:35: error: Application type mismatch: The argument
+  Eq.refl true
+has type
+  true = true
+but is expected to have type
+  Int.Internal.Linear.norm_eq_cert
+      (((((Int.Internal.Linear.Expr.var 1).add (Int.Internal.Linear.Expr.var 2)).sub
+                (Int.Internal.Linear.Expr.var 3)).add
+            (Int.Internal.Linear.Expr.mulL 2 (Int.Internal.Linear.Expr.var 0))).add
+        (Int.Internal.Linear.Expr.num 1))
+      (Int.Internal.Linear.Expr.num 0)
+      (Int.Internal.Linear.Poly.add (-1) 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num 1))))) =
+    true
+in the application
+  eagerReduce (Eq.refl true)
+'AdynatosClaim_E14619202_3' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Claims.lean:2517:12: error: Application type mismatch: The argument
+  Eq.refl (Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0))
+has type
+  Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0)
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (Int.neg_k 1)
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add (-1) 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num 2)))))
+      (Int.Internal.Linear.Poly.add (-1) 8
+        (Int.Internal.Linear.Poly.add 1 3
+          (Int.Internal.Linear.Poly.add 1 2
+            (Int.Internal.Linear.Poly.add (-1) 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num 2))))))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx 1 1
+    (Int.Internal.Linear.Poly.add 1 3
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add (-1) 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num 2)))))
+    (Int.Internal.Linear.Poly.add (-1) 8
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add (-1) 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num 2))))))
+    (Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0))
+    (Eq.refl (Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0)))
+Claims.lean:2602:35: error: Application type mismatch: The argument
+  Eq.refl true
+has type
+  true = true
+but is expected to have type
+  Int.Internal.Linear.norm_eq_cert
+      (((((Int.Internal.Linear.Expr.mulL 2 (Int.Internal.Linear.Expr.var 1)).add (Int.Internal.Linear.Expr.var 2)).sub
+                (Int.Internal.Linear.Expr.var 3)).add
+            (Int.Internal.Linear.Expr.var 0)).add
+        (Int.Internal.Linear.Expr.num 2))
+      (Int.Internal.Linear.Expr.num 0)
+      (Int.Internal.Linear.Poly.add (-1) 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 2 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 2))))) =
+    true
+in the application
+  eagerReduce (Eq.refl true)
+'AdynatosClaim_E15045004_3' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Claims.lean:2697:12: error: Application type mismatch: The argument
+  Eq.refl (Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0))
+has type
+  Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0)
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (Int.neg_k 1)
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 3 2
+          (Int.Internal.Linear.Poly.add (-1) 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))))
+      (Int.Internal.Linear.Poly.add (-1) 8
+        (Int.Internal.Linear.Poly.add 1 3
+          (Int.Internal.Linear.Poly.add 3 2
+            (Int.Internal.Linear.Poly.add (-1) 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx 1 1
+    (Int.Internal.Linear.Poly.add 1 3
+      (Int.Internal.Linear.Poly.add 3 2
+        (Int.Internal.Linear.Poly.add (-1) 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))))
+    (Int.Internal.Linear.Poly.add (-1) 8
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 3 2
+          (Int.Internal.Linear.Poly.add (-1) 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))))
+    (Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0))
+    (Eq.refl (Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0)))
+Claims.lean:2780:35: error: Application type mismatch: The argument
+  Eq.refl true
+has type
+  true = true
+but is expected to have type
+  Int.Internal.Linear.norm_eq_cert
+      (((((Int.Internal.Linear.Expr.var 1).add (Int.Internal.Linear.Expr.var 2)).sub
+                (Int.Internal.Linear.Expr.var 3)).add
+            (Int.Internal.Linear.Expr.mulL 3 (Int.Internal.Linear.Expr.var 0))).add
+        (Int.Internal.Linear.Expr.num 1))
+      (Int.Internal.Linear.Expr.num 0)
+      (Int.Internal.Linear.Poly.add (-1) 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 3 0 (Int.Internal.Linear.Poly.num 1))))) =
+    true
+in the application
+  eagerReduce (Eq.refl true)
+'AdynatosClaim_E1505777806_3' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Claims.lean:2869:12: error: Application type mismatch: The argument
+  Eq.refl (Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0))
+has type
+  Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0)
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (Int.neg_k 1)
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 6 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))
+      (Int.Internal.Linear.Poly.add (-1) 7
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 6 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx 1 1
+    (Int.Internal.Linear.Poly.add 1 2
+      (Int.Internal.Linear.Poly.add 6 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))
+    (Int.Internal.Linear.Poly.add (-1) 7
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 6 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))))
+    (Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0))
+    (Eq.refl (Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0)))
+Claims.lean:2877:14: error: Application type mismatch: The argument
+  Eq.refl
+    (Int.Internal.Linear.Poly.add 1 2
+      (Int.Internal.Linear.Poly.add 6 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))
+has type
+  Int.Internal.Linear.Poly.add 1 2
+      (Int.Internal.Linear.Poly.add 6 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))) =
+    Int.Internal.Linear.Poly.add 1 2
+      (Int.Internal.Linear.Poly.add 6 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 2
+      (Int.Internal.Linear.Poly.add 6 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (-1).neg_k
+      (Int.Internal.Linear.Poly.add (-1) 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 6 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))))
+      (Int.Internal.Linear.Poly.add 1 3 (Int.Internal.Linear.Poly.num 0))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx (-1) 1
+    (Int.Internal.Linear.Poly.add (-1) 3
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 6 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))))
+    (Int.Internal.Linear.Poly.add 1 3 (Int.Internal.Linear.Poly.num 0))
+    (Int.Internal.Linear.Poly.add 1 2
+      (Int.Internal.Linear.Poly.add 6 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))
+    (Eq.refl
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 6 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))))
+'AdynatosClaim_E1645404064616962_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Claims.lean:3005:23: error: Application type mismatch: The argument
+  Eq.refl true
+has type
+  true = true
+but is expected to have type
+  ((Int.Internal.Linear.Poly.add (-1) 8 (Int.Internal.Linear.Poly.num 0)).coeff_k 8).bneZero_k = true
+in the application
+  eagerReduce (Eq.refl true)
+Claims.lean:3099:35: error: Application type mismatch: The argument
+  Eq.refl true
+has type
+  true = true
+but is expected to have type
+  Int.Internal.Linear.norm_eq_cert
+      (((((Int.Internal.Linear.Expr.var 2).add (Int.Internal.Linear.Expr.var 3)).add
+                (Int.Internal.Linear.Expr.mulL 4 (Int.Internal.Linear.Expr.var 0))).sub
+            (Int.Internal.Linear.Expr.var 1)).sub
+        (Int.Internal.Linear.Expr.num 1))
+      (Int.Internal.Linear.Expr.num 0)
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add (-1) 1
+            (Int.Internal.Linear.Poly.add 4 0 (Int.Internal.Linear.Poly.num (-1)))))) =
+    true
+in the application
+  eagerReduce (Eq.refl true)
+'AdynatosClaim_E17895590079_46' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Claims.lean:3198:12: error: Application type mismatch: The argument
+  Eq.refl (Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0))
+has type
+  Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0)
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (Int.neg_k 1)
+      (Int.Internal.Linear.Poly.add 1 5
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 3 0 (Int.Internal.Linear.Poly.num 1)))))
+      (Int.Internal.Linear.Poly.add (-1) 9
+        (Int.Internal.Linear.Poly.add 1 5
+          (Int.Internal.Linear.Poly.add 1 2
+            (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 3 0 (Int.Internal.Linear.Poly.num 1))))))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx 1 1
+    (Int.Internal.Linear.Poly.add 1 5
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 3 0 (Int.Internal.Linear.Poly.num 1)))))
+    (Int.Internal.Linear.Poly.add (-1) 9
+      (Int.Internal.Linear.Poly.add 1 5
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 3 0 (Int.Internal.Linear.Poly.num 1))))))
+    (Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0))
+    (Eq.refl (Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0)))
+Claims.lean:3209:14: error: Application type mismatch: The argument
+  Eq.refl
+    (Int.Internal.Linear.Poly.add 1 5
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 3 0 (Int.Internal.Linear.Poly.num 1)))))
+has type
+  Int.Internal.Linear.Poly.add 1 5
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 3 0 (Int.Internal.Linear.Poly.num 1)))) =
+    Int.Internal.Linear.Poly.add 1 5
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 3 0 (Int.Internal.Linear.Poly.num 1))))
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 5
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 3 0 (Int.Internal.Linear.Poly.num 1)))) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (-1).neg_k
+      (Int.Internal.Linear.Poly.add 1 5
+        (Int.Internal.Linear.Poly.add (-1) 4
+          (Int.Internal.Linear.Poly.add 1 2
+            (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 3 0 (Int.Internal.Linear.Poly.num 1))))))
+      (Int.Internal.Linear.Poly.add 1 4 (Int.Internal.Linear.Poly.num 0))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx (-1) 1
+    (Int.Internal.Linear.Poly.add 1 5
+      (Int.Internal.Linear.Poly.add (-1) 4
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 3 0 (Int.Internal.Linear.Poly.num 1))))))
+    (Int.Internal.Linear.Poly.add 1 4 (Int.Internal.Linear.Poly.num 0))
+    (Int.Internal.Linear.Poly.add 1 5
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 3 0 (Int.Internal.Linear.Poly.num 1)))))
+    (Eq.refl
+      (Int.Internal.Linear.Poly.add 1 5
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 3 0 (Int.Internal.Linear.Poly.num 1))))))
+'AdynatosClaim_E1993463030_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Claims.lean:3369:23: error: Application type mismatch: The argument
+  Eq.refl true
+has type
+  true = true
+but is expected to have type
+  ((Int.Internal.Linear.Poly.add (-1) 7 (Int.Internal.Linear.Poly.num 0)).coeff_k 7).bneZero_k = true
+in the application
+  eagerReduce (Eq.refl true)
+Claims.lean:3464:35: error: Application type mismatch: The argument
+  Eq.refl true
+has type
+  true = true
+but is expected to have type
+  Int.Internal.Linear.norm_eq_cert
+      (((((Int.Internal.Linear.Expr.var 1).add (Int.Internal.Linear.Expr.var 3)).add
+                (Int.Internal.Linear.Expr.mulL 8 (Int.Internal.Linear.Expr.var 0))).sub
+            (Int.Internal.Linear.Expr.var 2)).sub
+        (Int.Internal.Linear.Expr.num 1))
+      (Int.Internal.Linear.Expr.num 0)
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add (-1) 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 8 0 (Int.Internal.Linear.Poly.num (-1)))))) =
+    true
+in the application
+  eagerReduce (Eq.refl true)
+'AdynatosClaim_E2014164429406309599_10' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Claims.lean:3557:12: error: Application type mismatch: The argument
+  Eq.refl (Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0))
+has type
+  Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0)
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (Int.neg_k 1)
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 2 1 (Int.Internal.Linear.Poly.add 3 0 (Int.Internal.Linear.Poly.num (-1)))))
+      (Int.Internal.Linear.Poly.add (-1) 7
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 2 1 (Int.Internal.Linear.Poly.add 3 0 (Int.Internal.Linear.Poly.num (-1))))))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx 1 1
+    (Int.Internal.Linear.Poly.add 1 2
+      (Int.Internal.Linear.Poly.add 2 1 (Int.Internal.Linear.Poly.add 3 0 (Int.Internal.Linear.Poly.num (-1)))))
+    (Int.Internal.Linear.Poly.add (-1) 7
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 2 1 (Int.Internal.Linear.Poly.add 3 0 (Int.Internal.Linear.Poly.num (-1))))))
+    (Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0))
+    (Eq.refl (Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0)))
+Claims.lean:3627:35: error: Application type mismatch: The argument
+  Eq.refl true
+has type
+  true = true
+but is expected to have type
+  Int.Internal.Linear.norm_eq_cert
+      ((((Int.Internal.Linear.Expr.mulL 3 (Int.Internal.Linear.Expr.var 1)).add (Int.Internal.Linear.Expr.var 2)).add
+            (Int.Internal.Linear.Expr.mulL 2 (Int.Internal.Linear.Expr.var 0))).sub
+        (Int.Internal.Linear.Expr.num 1))
+      (Int.Internal.Linear.Expr.num 0)
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 3 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num (-1))))) =
+    true
+in the application
+  eagerReduce (Eq.refl true)
+'AdynatosClaim_E20532669209_2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Claims.lean:3711:12: error: Application type mismatch: The argument
+  Eq.refl (Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0))
+has type
+  Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0)
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (Int.neg_k 1)
+      (Int.Internal.Linear.Poly.add 3 3
+        (Int.Internal.Linear.Poly.add 2 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num (-1))))))
+      (Int.Internal.Linear.Poly.add (-1) 7
+        (Int.Internal.Linear.Poly.add 3 3
+          (Int.Internal.Linear.Poly.add 2 2
+            (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num (-1)))))))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx 1 1
+    (Int.Internal.Linear.Poly.add 3 3
+      (Int.Internal.Linear.Poly.add 2 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num (-1))))))
+    (Int.Internal.Linear.Poly.add (-1) 7
+      (Int.Internal.Linear.Poly.add 3 3
+        (Int.Internal.Linear.Poly.add 2 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num (-1)))))))
+    (Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0))
+    (Eq.refl (Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0)))
+Claims.lean:3793:35: error: Application type mismatch: The argument
+  Eq.refl true
+has type
+  true = true
+but is expected to have type
+  Int.Internal.Linear.norm_eq_cert
+      (((((Int.Internal.Linear.Expr.var 1).add (Int.Internal.Linear.Expr.var 3)).add
+                (Int.Internal.Linear.Expr.mulL 2 (Int.Internal.Linear.Expr.var 0))).add
+            (Int.Internal.Linear.Expr.mulL 3 (Int.Internal.Linear.Expr.var 2))).sub
+        (Int.Internal.Linear.Expr.num 1))
+      (Int.Internal.Linear.Expr.num 0)
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 3 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num (-1)))))) =
+    true
+in the application
+  eagerReduce (Eq.refl true)
+'AdynatosClaim_E210853875_2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Claims.lean:3884:12: error: Application type mismatch: The argument
+  Eq.refl (Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0))
+has type
+  Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0)
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (Int.neg_k 1)
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num 3))))
+      (Int.Internal.Linear.Poly.add (-1) 7
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num 3)))))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx 1 1
+    (Int.Internal.Linear.Poly.add 1 2
+      (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num 3))))
+    (Int.Internal.Linear.Poly.add (-1) 7
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num 3)))))
+    (Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0))
+    (Eq.refl (Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0)))
+Claims.lean:3892:14: error: Application type mismatch: The argument
+  Eq.refl
+    (Int.Internal.Linear.Poly.add 1 2
+      (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num 3))))
+has type
+  Int.Internal.Linear.Poly.add 1 2
+      (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num 3))) =
+    Int.Internal.Linear.Poly.add 1 2
+      (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num 3)))
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 2
+      (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num 3))) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (-1).neg_k
+      (Int.Internal.Linear.Poly.add (-1) 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num 3)))))
+      (Int.Internal.Linear.Poly.add 1 3 (Int.Internal.Linear.Poly.num 0))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx (-1) 1
+    (Int.Internal.Linear.Poly.add (-1) 3
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num 3)))))
+    (Int.Internal.Linear.Poly.add 1 3 (Int.Internal.Linear.Poly.num 0))
+    (Int.Internal.Linear.Poly.add 1 2
+      (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num 3))))
+    (Eq.refl
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num 3)))))
+'AdynatosClaim_E30090008_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Claims.lean:4032:12: error: Application type mismatch: The argument
+  Eq.refl (Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0))
+has type
+  Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0)
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (Int.neg_k 1)
+      (Int.Internal.Linear.Poly.add 4 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 2 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num (-1))))))
+      (Int.Internal.Linear.Poly.add (-1) 7
+        (Int.Internal.Linear.Poly.add 4 3
+          (Int.Internal.Linear.Poly.add 1 2
+            (Int.Internal.Linear.Poly.add 2 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num (-1)))))))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx 1 1
+    (Int.Internal.Linear.Poly.add 4 3
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 2 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num (-1))))))
+    (Int.Internal.Linear.Poly.add (-1) 7
+      (Int.Internal.Linear.Poly.add 4 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 2 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num (-1)))))))
+    (Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0))
+    (Eq.refl (Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0)))
+Claims.lean:4115:35: error: Application type mismatch: The argument
+  Eq.refl true
+has type
+  true = true
+but is expected to have type
+  Int.Internal.Linear.norm_eq_cert
+      (((((Int.Internal.Linear.Expr.var 1).add (Int.Internal.Linear.Expr.mulL 2 (Int.Internal.Linear.Expr.var 3))).add
+                (Int.Internal.Linear.Expr.var 0)).add
+            (Int.Internal.Linear.Expr.mulL 4 (Int.Internal.Linear.Expr.var 2))).sub
+        (Int.Internal.Linear.Expr.num 1))
+      (Int.Internal.Linear.Expr.num 0)
+      (Int.Internal.Linear.Poly.add 2 3
+        (Int.Internal.Linear.Poly.add 4 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num (-1)))))) =
+    true
+in the application
+  eagerReduce (Eq.refl true)
+'AdynatosClaim_E30706875_2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Claims.lean:4208:12: error: Application type mismatch: The argument
+  Eq.refl (Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0))
+has type
+  Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0)
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (Int.neg_k 1)
+      (Int.Internal.Linear.Poly.add 1 5
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 2 1 (Int.Internal.Linear.Poly.add (-1) 0 (Int.Internal.Linear.Poly.num 1)))))
+      (Int.Internal.Linear.Poly.add (-1) 9
+        (Int.Internal.Linear.Poly.add 1 5
+          (Int.Internal.Linear.Poly.add 1 2
+            (Int.Internal.Linear.Poly.add 2 1 (Int.Internal.Linear.Poly.add (-1) 0 (Int.Internal.Linear.Poly.num 1))))))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx 1 1
+    (Int.Internal.Linear.Poly.add 1 5
+      (Int.Internal.Linear.Poly.add 1 2
+        (Int.Internal.Linear.Poly.add 2 1 (Int.Internal.Linear.Poly.add (-1) 0 (Int.Internal.Linear.Poly.num 1)))))
+    (Int.Internal.Linear.Poly.add (-1) 9
+      (Int.Internal.Linear.Poly.add 1 5
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 2 1 (Int.Internal.Linear.Poly.add (-1) 0 (Int.Internal.Linear.Poly.num 1))))))
+    (Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0))
+    (Eq.refl (Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0)))
+Claims.lean:4293:35: error: Application type mismatch: The argument
+  Eq.refl true
+has type
+  true = true
+but is expected to have type
+  Int.Internal.Linear.norm_eq_cert
+      (((((Int.Internal.Linear.Expr.mulL 2 (Int.Internal.Linear.Expr.var 1)).add (Int.Internal.Linear.Expr.var 2)).add
+                (Int.Internal.Linear.Expr.var 0)).sub
+            (Int.Internal.Linear.Expr.var 3)).add
+        (Int.Internal.Linear.Expr.num 1))
+      (Int.Internal.Linear.Expr.num 0)
+      (Int.Internal.Linear.Poly.add (-1) 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 2 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))) =
+    true
+in the application
+  eagerReduce (Eq.refl true)
+'AdynatosClaim_E35297894_5' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Claims.lean:4378:23: error: Application type mismatch: The argument
+  Eq.refl true
+has type
+  true = true
+but is expected to have type
+  ((Int.Internal.Linear.Poly.add (-1) 7 (Int.Internal.Linear.Poly.num 0)).coeff_k 7).bneZero_k = true
+in the application
+  eagerReduce (Eq.refl true)
+Claims.lean:4471:35: error: Application type mismatch: The argument
+  Eq.refl true
+has type
+  true = true
+but is expected to have type
+  Int.Internal.Linear.norm_eq_cert
+      (((((Int.Internal.Linear.Expr.var 1).add (Int.Internal.Linear.Expr.var 3)).add
+                (Int.Internal.Linear.Expr.mulL 8 (Int.Internal.Linear.Expr.var 0))).sub
+            (Int.Internal.Linear.Expr.var 2)).add
+        (Int.Internal.Linear.Expr.num 1))
+      (Int.Internal.Linear.Expr.num 0)
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add (-1) 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 8 0 (Int.Internal.Linear.Poly.num 1))))) =
+    true
+in the application
+  eagerReduce (Eq.refl true)
+'AdynatosClaim_E4028328858812619198_5' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Claims.lean:4566:12: error: Application type mismatch: The argument
+  Eq.refl (Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0))
+has type
+  Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0)
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (Int.neg_k 1)
+      (Int.Internal.Linear.Poly.add 3 3
+        (Int.Internal.Linear.Poly.add 2 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))))
+      (Int.Internal.Linear.Poly.add (-1) 7
+        (Int.Internal.Linear.Poly.add 3 3
+          (Int.Internal.Linear.Poly.add 2 2
+            (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx 1 1
+    (Int.Internal.Linear.Poly.add 3 3
+      (Int.Internal.Linear.Poly.add 2 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))))
+    (Int.Internal.Linear.Poly.add (-1) 7
+      (Int.Internal.Linear.Poly.add 3 3
+        (Int.Internal.Linear.Poly.add 2 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))))
+    (Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0))
+    (Eq.refl (Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0)))
+Claims.lean:4577:14: error: Application type mismatch: The argument
+  Eq.refl
+    (Int.Internal.Linear.Poly.add 3 3
+      (Int.Internal.Linear.Poly.add 2 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))))
+has type
+  Int.Internal.Linear.Poly.add 3 3
+      (Int.Internal.Linear.Poly.add 2 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))) =
+    Int.Internal.Linear.Poly.add 3 3
+      (Int.Internal.Linear.Poly.add 2 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))
+but is expected to have type
+  Int.Internal.Linear.Poly.add 3 3
+      (Int.Internal.Linear.Poly.add 2 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (-1).neg_k
+      (Int.Internal.Linear.Poly.add (-1) 4
+        (Int.Internal.Linear.Poly.add 3 3
+          (Int.Internal.Linear.Poly.add 2 2
+            (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))))
+      (Int.Internal.Linear.Poly.add 1 4 (Int.Internal.Linear.Poly.num 0))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx (-1) 1
+    (Int.Internal.Linear.Poly.add (-1) 4
+      (Int.Internal.Linear.Poly.add 3 3
+        (Int.Internal.Linear.Poly.add 2 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))))
+    (Int.Internal.Linear.Poly.add 1 4 (Int.Internal.Linear.Poly.num 0))
+    (Int.Internal.Linear.Poly.add 3 3
+      (Int.Internal.Linear.Poly.add 2 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))))
+    (Eq.refl
+      (Int.Internal.Linear.Poly.add 3 3
+        (Int.Internal.Linear.Poly.add 2 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))))
+'AdynatosClaim_E421707750_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Claims.lean:4747:12: error: Application type mismatch: The argument
+  Eq.refl (Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0))
+has type
+  Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0)
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (Int.neg_k 1)
+      (Int.Internal.Linear.Poly.add 1 4
+        (Int.Internal.Linear.Poly.add 1 3
+          (Int.Internal.Linear.Poly.add 2 2
+            (Int.Internal.Linear.Poly.add (-1) 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))))
+      (Int.Internal.Linear.Poly.add (-1) 9
+        (Int.Internal.Linear.Poly.add 1 4
+          (Int.Internal.Linear.Poly.add 1 3
+            (Int.Internal.Linear.Poly.add 2 2
+              (Int.Internal.Linear.Poly.add (-1) 1
+                (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))))))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx 1 1
+    (Int.Internal.Linear.Poly.add 1 4
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 2 2
+          (Int.Internal.Linear.Poly.add (-1) 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))))
+    (Int.Internal.Linear.Poly.add (-1) 9
+      (Int.Internal.Linear.Poly.add 1 4
+        (Int.Internal.Linear.Poly.add 1 3
+          (Int.Internal.Linear.Poly.add 2 2
+            (Int.Internal.Linear.Poly.add (-1) 1
+              (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))))))
+    (Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0))
+    (Eq.refl (Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0)))
+Claims.lean:4845:35: error: Application type mismatch: The argument
+  Eq.refl true
+has type
+  true = true
+but is expected to have type
+  Int.Internal.Linear.norm_eq_cert
+      ((((((Int.Internal.Linear.Expr.var 1).add (Int.Internal.Linear.Expr.var 2)).sub
+                    (Int.Internal.Linear.Expr.var 4)).add
+                (Int.Internal.Linear.Expr.mulL 2 (Int.Internal.Linear.Expr.var 0))).add
+            (Int.Internal.Linear.Expr.var 3)).add
+        (Int.Internal.Linear.Expr.num 1))
+      (Int.Internal.Linear.Expr.num 0)
+      (Int.Internal.Linear.Poly.add (-1) 4
+        (Int.Internal.Linear.Poly.add 1 3
+          (Int.Internal.Linear.Poly.add 1 2
+            (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num 1)))))) =
+    true
+in the application
+  eagerReduce (Eq.refl true)
+'AdynatosClaim_E73096010_3' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Claims.lean:4957:12: error: Application type mismatch: The argument
+  Eq.refl (Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0))
+has type
+  Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0)
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (Int.neg_k 1)
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 2 2
+          (Int.Internal.Linear.Poly.add (-2) 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num (-1))))))
+      (Int.Internal.Linear.Poly.add (-1) 8
+        (Int.Internal.Linear.Poly.add 1 3
+          (Int.Internal.Linear.Poly.add 2 2
+            (Int.Internal.Linear.Poly.add (-2) 1
+              (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num (-1)))))))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx 1 1
+    (Int.Internal.Linear.Poly.add 1 3
+      (Int.Internal.Linear.Poly.add 2 2
+        (Int.Internal.Linear.Poly.add (-2) 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num (-1))))))
+    (Int.Internal.Linear.Poly.add (-1) 8
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 2 2
+          (Int.Internal.Linear.Poly.add (-2) 1
+            (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num (-1)))))))
+    (Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0))
+    (Eq.refl (Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0)))
+Claims.lean:5040:35: error: Application type mismatch: The argument
+  Eq.refl true
+has type
+  true = true
+but is expected to have type
+  Int.Internal.Linear.norm_eq_cert
+      (((((Int.Internal.Linear.Expr.var 1).add (Int.Internal.Linear.Expr.var 2)).sub
+                (Int.Internal.Linear.Expr.mulL 2 (Int.Internal.Linear.Expr.var 3))).add
+            (Int.Internal.Linear.Expr.mulL 2 (Int.Internal.Linear.Expr.var 0))).sub
+        (Int.Internal.Linear.Expr.num 1))
+      (Int.Internal.Linear.Expr.num 0)
+      (Int.Internal.Linear.Poly.add (-2) 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 2 0 (Int.Internal.Linear.Poly.num (-1)))))) =
+    true
+in the application
+  eagerReduce (Eq.refl true)
+'AdynatosClaim_E7309601_18' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Claims.lean:5135:12: error: Application type mismatch: The argument
+  Eq.refl (Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0))
+has type
+  Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0)
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (Int.neg_k 1)
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 3 2
+          (Int.Internal.Linear.Poly.add (-1) 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num (-1))))))
+      (Int.Internal.Linear.Poly.add (-1) 8
+        (Int.Internal.Linear.Poly.add 1 3
+          (Int.Internal.Linear.Poly.add 3 2
+            (Int.Internal.Linear.Poly.add (-1) 1
+              (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num (-1)))))))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx 1 1
+    (Int.Internal.Linear.Poly.add 1 3
+      (Int.Internal.Linear.Poly.add 3 2
+        (Int.Internal.Linear.Poly.add (-1) 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num (-1))))))
+    (Int.Internal.Linear.Poly.add (-1) 8
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 3 2
+          (Int.Internal.Linear.Poly.add (-1) 1
+            (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num (-1)))))))
+    (Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0))
+    (Eq.refl (Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0)))
+Claims.lean:5218:35: error: Application type mismatch: The argument
+  Eq.refl true
+has type
+  true = true
+but is expected to have type
+  Int.Internal.Linear.norm_eq_cert
+      (((((Int.Internal.Linear.Expr.var 1).add (Int.Internal.Linear.Expr.var 2)).sub
+                (Int.Internal.Linear.Expr.var 3)).add
+            (Int.Internal.Linear.Expr.mulL 3 (Int.Internal.Linear.Expr.var 0))).sub
+        (Int.Internal.Linear.Expr.num 1))
+      (Int.Internal.Linear.Expr.num 0)
+      (Int.Internal.Linear.Poly.add (-1) 3
+        (Int.Internal.Linear.Poly.add 1 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 3 0 (Int.Internal.Linear.Poly.num (-1)))))) =
+    true
+in the application
+  eagerReduce (Eq.refl true)
+'AdynatosClaim_E752888903_6' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Claims.lean:5311:12: error: Application type mismatch: The argument
+  Eq.refl (Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0))
+has type
+  Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0)
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (Int.neg_k 1)
+      (Int.Internal.Linear.Poly.add 2 3
+        (Int.Internal.Linear.Poly.add 3 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))))
+      (Int.Internal.Linear.Poly.add (-1) 7
+        (Int.Internal.Linear.Poly.add 2 3
+          (Int.Internal.Linear.Poly.add 3 2
+            (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx 1 1
+    (Int.Internal.Linear.Poly.add 2 3
+      (Int.Internal.Linear.Poly.add 3 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))))
+    (Int.Internal.Linear.Poly.add (-1) 7
+      (Int.Internal.Linear.Poly.add 2 3
+        (Int.Internal.Linear.Poly.add 3 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))))
+    (Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0))
+    (Eq.refl (Int.Internal.Linear.Poly.add 1 7 (Int.Internal.Linear.Poly.num 0)))
+Claims.lean:5322:14: error: Application type mismatch: The argument
+  Eq.refl
+    (Int.Internal.Linear.Poly.add 2 3
+      (Int.Internal.Linear.Poly.add 3 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))))
+has type
+  Int.Internal.Linear.Poly.add 2 3
+      (Int.Internal.Linear.Poly.add 3 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))) =
+    Int.Internal.Linear.Poly.add 2 3
+      (Int.Internal.Linear.Poly.add 3 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))
+but is expected to have type
+  Int.Internal.Linear.Poly.add 2 3
+      (Int.Internal.Linear.Poly.add 3 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (-1).neg_k
+      (Int.Internal.Linear.Poly.add (-1) 4
+        (Int.Internal.Linear.Poly.add 2 3
+          (Int.Internal.Linear.Poly.add 3 2
+            (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))))
+      (Int.Internal.Linear.Poly.add 1 4 (Int.Internal.Linear.Poly.num 0))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx (-1) 1
+    (Int.Internal.Linear.Poly.add (-1) 4
+      (Int.Internal.Linear.Poly.add 2 3
+        (Int.Internal.Linear.Poly.add 3 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))))
+    (Int.Internal.Linear.Poly.add 1 4 (Int.Internal.Linear.Poly.num 0))
+    (Int.Internal.Linear.Poly.add 2 3
+      (Int.Internal.Linear.Poly.add 3 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))))
+    (Eq.refl
+      (Int.Internal.Linear.Poly.add 2 3
+        (Int.Internal.Linear.Poly.add 3 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))))
+'AdynatosClaim_E8687179650_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Claims.lean:5488:12: error: Application type mismatch: The argument
+  Eq.refl (Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0))
+has type
+  Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0)
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (Int.neg_k 1)
+      (Int.Internal.Linear.Poly.add 1 5
+        (Int.Internal.Linear.Poly.add 4 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))))
+      (Int.Internal.Linear.Poly.add (-1) 9
+        (Int.Internal.Linear.Poly.add 1 5
+          (Int.Internal.Linear.Poly.add 4 2
+            (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx 1 1
+    (Int.Internal.Linear.Poly.add 1 5
+      (Int.Internal.Linear.Poly.add 4 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))))
+    (Int.Internal.Linear.Poly.add (-1) 9
+      (Int.Internal.Linear.Poly.add 1 5
+        (Int.Internal.Linear.Poly.add 4 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))))
+    (Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0))
+    (Eq.refl (Int.Internal.Linear.Poly.add 1 9 (Int.Internal.Linear.Poly.num 0)))
+Claims.lean:5499:14: error: Application type mismatch: The argument
+  Eq.refl
+    (Int.Internal.Linear.Poly.add 1 5
+      (Int.Internal.Linear.Poly.add 4 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))))
+has type
+  Int.Internal.Linear.Poly.add 1 5
+      (Int.Internal.Linear.Poly.add 4 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))) =
+    Int.Internal.Linear.Poly.add 1 5
+      (Int.Internal.Linear.Poly.add 4 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 5
+      (Int.Internal.Linear.Poly.add 4 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (-1).neg_k
+      (Int.Internal.Linear.Poly.add 1 5
+        (Int.Internal.Linear.Poly.add (-1) 4
+          (Int.Internal.Linear.Poly.add 4 2
+            (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))))
+      (Int.Internal.Linear.Poly.add 1 4 (Int.Internal.Linear.Poly.num 0))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx (-1) 1
+    (Int.Internal.Linear.Poly.add 1 5
+      (Int.Internal.Linear.Poly.add (-1) 4
+        (Int.Internal.Linear.Poly.add 4 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))))
+    (Int.Internal.Linear.Poly.add 1 4 (Int.Internal.Linear.Poly.num 0))
+    (Int.Internal.Linear.Poly.add 1 5
+      (Int.Internal.Linear.Poly.add 4 2
+        (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1)))))
+    (Eq.refl
+      (Int.Internal.Linear.Poly.add 1 5
+        (Int.Internal.Linear.Poly.add 4 2
+          (Int.Internal.Linear.Poly.add 1 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))))
+'AdynatosClaim_E88708750_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Claims.lean:5665:12: error: Application type mismatch: The argument
+  Eq.refl (Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0))
+has type
+  Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0)
+but is expected to have type
+  Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0) =
+    Int.Internal.Linear.Poly.combine_mul_k 1 (Int.neg_k 1)
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 2 2
+          (Int.Internal.Linear.Poly.add 2 1 (Int.Internal.Linear.Poly.add (-1) 0 (Int.Internal.Linear.Poly.num 1)))))
+      (Int.Internal.Linear.Poly.add (-1) 8
+        (Int.Internal.Linear.Poly.add 1 3
+          (Int.Internal.Linear.Poly.add 2 2
+            (Int.Internal.Linear.Poly.add 2 1 (Int.Internal.Linear.Poly.add (-1) 0 (Int.Internal.Linear.Poly.num 1))))))
+in the application
+  Int.Internal.Linear.eq_eq_subst'_rfl ctx 1 1
+    (Int.Internal.Linear.Poly.add 1 3
+      (Int.Internal.Linear.Poly.add 2 2
+        (Int.Internal.Linear.Poly.add 2 1 (Int.Internal.Linear.Poly.add (-1) 0 (Int.Internal.Linear.Poly.num 1)))))
+    (Int.Internal.Linear.Poly.add (-1) 8
+      (Int.Internal.Linear.Poly.add 1 3
+        (Int.Internal.Linear.Poly.add 2 2
+          (Int.Internal.Linear.Poly.add 2 1 (Int.Internal.Linear.Poly.add (-1) 0 (Int.Internal.Linear.Poly.num 1))))))
+    (Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0))
+    (Eq.refl (Int.Internal.Linear.Poly.add 1 8 (Int.Internal.Linear.Poly.num 0)))
+Claims.lean:5750:35: error: Application type mismatch: The argument
+  Eq.refl true
+has type
+  true = true
+but is expected to have type
+  Int.Internal.Linear.norm_eq_cert
+      (((((Int.Internal.Linear.Expr.var 2).neg.add
+                    (Int.Internal.Linear.Expr.mulL 2 (Int.Internal.Linear.Expr.var 3))).add
+                (Int.Internal.Linear.Expr.var 0)).add
+            (Int.Internal.Linear.Expr.mulL 2 (Int.Internal.Linear.Expr.var 1))).add
+        (Int.Internal.Linear.Expr.num 1))
+      (Int.Internal.Linear.Expr.num 0)
+      (Int.Internal.Linear.Poly.add 2 3
+        (Int.Internal.Linear.Poly.add (-1) 2
+          (Int.Internal.Linear.Poly.add 2 1 (Int.Internal.Linear.Poly.add 1 0 (Int.Internal.Linear.Poly.num 1))))) =
+    true
+in the application
+  eagerReduce (Eq.refl true)
+'AdynatosClaim_E980766_53' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
